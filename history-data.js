@@ -330,6 +330,19 @@ window.HistoryData = {
       places: ["houston-motorsports-park"],
       events: [],
       documents: []
+    },
+    "rolf-schild-obe": {
+      id: "rolf-schild-obe",
+      name: "Rolf Schild",
+      years: "1924&ndash;2003",
+      birthPlace: "Cologne, Germany",
+      role: "Engineer &middot; Businessman &middot; OBE &middot; Wider Schild Story",
+      wideStory: true,
+      summary: "Born in Cologne in 1924 to a Jewish textile merchant, Rolf Schild was sent to England on the Kindertransport in 1939 at age fifteen; his parents were later murdered by the Nazis at the Che&#322;mno extermination camp. Interned in Britain as an enemy alien, he trained as an engineer, developed early medical devices including a heart lung machine and a catheter based pressure transducer, and went on to build Huntleigh Technology into a major international healthcare equipment maker. In August 1979 he and his family were kidnapped for ransom while on holiday in Sardinia. Appointed OBE in 1997 for his achievements in medical design, he died in 2003. Presented here as wider Schild surname history, not a proven branch of our direct family line.",
+      stories: ["rolf-schild"],
+      places: ["cologne-germany", "liverpool-england", "isle-of-man-internment", "luton-england", "sardinia-italy"],
+      events: ["birth-rolf-1924", "kindertransport-1939", "isle-of-man-internment-1940", "parents-murdered-chelmno-1942", "medical-engineering-1950s", "founds-se-technology-1950s", "huntleigh-technology-1973-1975", "sardinia-kidnapping-1979", "rolf-released-1979", "family-released-1980", "kidnappers-convicted-1982", "obe-1997", "death-rolf-2003"],
+      documents: ["rolf-schild-obituary-telegraph", "rolf-schild-portrait-pending", "sardinia-kidnapping-press-pending"]
     }
   },
 
@@ -600,6 +613,61 @@ window.HistoryData = {
       people: ["jerry-schild-racer", "gina-schild-knowles", "jt-schild", "mason-mitchell-hmp"],
       stories: ["born-to-race"],
       events: ["jerry-schild-hmp-championship-2006", "gina-hmp-lease-2019", "hmp-nascar-sanctioning-2020"]
+    },
+    "cologne-germany": {
+      id: "cologne-germany",
+      name: "Cologne, Germany",
+      region: "Rhine Province, Germany",
+      context: "wider-schild-story",
+      wideStory: true,
+      summary: "The city where Rolf Schild was born in 1924 to a Jewish textile merchant and attended the Jawne Gymnasium in the late 1930s, before leaving Germany on the Kindertransport in 1939. This entry describes the wider city, and is not evidence of a direct family connection.",
+      people: ["rolf-schild-obe"],
+      stories: ["rolf-schild"],
+      events: ["birth-rolf-1924", "parents-murdered-chelmno-1942"]
+    },
+    "liverpool-england": {
+      id: "liverpool-england",
+      name: "Liverpool, England",
+      region: "England, Britain",
+      context: "wider-schild-story",
+      wideStory: true,
+      summary: "The port city where Rolf Schild arrived in 1939 at age fifteen aboard a Kindertransport, while his parents remained behind in Germany. This entry describes the wider city, and is not evidence of a direct family connection.",
+      people: ["rolf-schild-obe"],
+      stories: ["rolf-schild"],
+      events: ["kindertransport-1939"]
+    },
+    "isle-of-man-internment": {
+      id: "isle-of-man-internment",
+      name: "Wartime Internment on the Isle of Man",
+      region: "Isle of Man, Britain",
+      context: "wider-schild-story",
+      wideStory: true,
+      summary: "After Britain classified him an enemy alien, Rolf Schild was interned for a time on the Isle of Man before being transferred to Manchester, where he trained to operate a capstan lathe. This entry describes the wider policy and place, and is not evidence of a direct family connection.",
+      people: ["rolf-schild-obe"],
+      stories: ["rolf-schild"],
+      events: ["isle-of-man-internment-1940"]
+    },
+    "luton-england": {
+      id: "luton-england",
+      name: "Luton, England",
+      region: "Bedfordshire, England",
+      context: "wider-schild-story",
+      wideStory: true,
+      summary: "The town where Rolf Schild&rsquo;s Huntleigh Technology PLC was based after the 1975 merger that formed it, growing into a major international healthcare equipment maker under his chairmanship. This entry describes the wider town, and is not evidence of a direct family connection.",
+      people: ["rolf-schild-obe"],
+      stories: ["rolf-schild"],
+      events: ["huntleigh-technology-1973-1975"]
+    },
+    "sardinia-italy": {
+      id: "sardinia-italy",
+      name: "Sardinia, Italy",
+      region: "Italy",
+      context: "wider-schild-story",
+      wideStory: true,
+      summary: "The Italian island where Rolf Schild, his wife Daphne, and their teenage daughter were kidnapped for ransom in August 1979, one of more than a dozen kidnappings on the island that year. This entry describes the wider place, and is not evidence of a direct family connection.",
+      people: ["rolf-schild-obe"],
+      stories: ["rolf-schild"],
+      events: ["sardinia-kidnapping-1979", "rolf-released-1979", "family-released-1980", "kidnappers-convicted-1982"]
     }
   },
 
@@ -684,6 +752,19 @@ window.HistoryData = {
       places: ["playland-park-houston", "meyer-speedway", "darlington-raceway-sc", "houston-motorsports-park"],
       events: ["charles-ray-racing-playland", "jerry-schild-meyer-debut-1972", "jerry-schild-nascar-cup-1974", "jerry-schild-state-championship-2003", "jerry-schild-hmp-championship-2006", "jerry-schild-kidney-donation-2009", "jerry-schild-death-2012", "gina-hmp-lease-2019", "hmp-nascar-sanctioning-2020"],
       documents: ["jerry-schild-obituary", "playland-park-context-pending", "darlington-raceway-context-2003", "jerry-schild-nascar-record-pending", "jerry-schild-racing-photo-pending", "gina-schild-knowles-photo-pending"]
+    },
+    "rolf-schild": {
+      id: "rolf-schild",
+      title: "From the Kindertransport to the Iron Lung",
+      subtitle: "The Extraordinary Life of Rolf Schild, OBE",
+      dateRange: "1924&ndash;2003",
+      location: "Cologne, Germany &middot; Luton, England",
+      wideStory: true,
+      teaser: "A fifteen year old refugee from Nazi Germany who lost his parents at Che&#322;mno grew up to help build the heart lung machine, found a healthcare technology empire, and survive a Sardinian kidnapping that made international news.",
+      people: ["rolf-schild-obe"],
+      places: ["cologne-germany", "liverpool-england", "isle-of-man-internment", "luton-england", "sardinia-italy"],
+      events: ["birth-rolf-1924", "kindertransport-1939", "isle-of-man-internment-1940", "parents-murdered-chelmno-1942", "medical-engineering-1950s", "founds-se-technology-1950s", "huntleigh-technology-1973-1975", "sardinia-kidnapping-1979", "rolf-released-1979", "family-released-1980", "kidnappers-convicted-1982", "obe-1997", "death-rolf-2003"],
+      documents: ["rolf-schild-obituary-telegraph", "rolf-schild-portrait-pending", "sardinia-kidnapping-press-pending"]
     }
   },
 
@@ -1197,6 +1278,149 @@ window.HistoryData = {
       people: ["gina-schild-knowles"],
       places: ["houston-motorsports-park"],
       story: "born-to-race",
+      sourceCount: 1
+    },
+    {
+      id: "birth-rolf-1924",
+      year: 1924,
+      date: "1924",
+      title: "Rolf Schild Born in Cologne",
+      description: "Rolf Schild was born in 1924 in Cologne, Germany, to a Jewish textile merchant. He later attended the Jawne Gymnasium in the late 1930s.",
+      people: ["rolf-schild-obe"],
+      places: ["cologne-germany"],
+      story: "rolf-schild",
+      sourceCount: 2
+    },
+    {
+      id: "kindertransport-1939",
+      year: 1939,
+      date: "1939",
+      title: "Escape on the Kindertransport",
+      description: "In 1939, fifteen year old Rolf Schild was sent to England via the Kindertransport, arriving in Liverpool. His parents stayed behind in Germany.",
+      people: ["rolf-schild-obe"],
+      places: ["liverpool-england", "cologne-germany"],
+      story: "rolf-schild",
+      sourceCount: 2
+    },
+    {
+      id: "isle-of-man-internment-1940",
+      year: 1940,
+      date: "1940",
+      title: "Classified an Enemy Alien, Interned on the Isle of Man",
+      description: "Classified an enemy alien in Britain, Rolf Schild was interned for a time on the Isle of Man, then transferred to Manchester, where he trained to operate a capstan lathe.",
+      people: ["rolf-schild-obe"],
+      places: ["isle-of-man-internment"],
+      story: "rolf-schild",
+      sourceCount: 1
+    },
+    {
+      id: "parents-murdered-chelmno-1942",
+      year: 1942,
+      date: "1942",
+      title: "Learns of His Parents&rsquo; Murder at Che&#322;mno",
+      description: "Rolf Schild later learned that his parents had been murdered by the Nazis at the Che&#322;mno extermination camp.",
+      people: ["rolf-schild-obe"],
+      places: ["cologne-germany"],
+      story: "rolf-schild",
+      sourceCount: 1
+    },
+    {
+      id: "medical-engineering-1950s",
+      year: 1950,
+      date: "Late 1940s to early 1950s",
+      title: "Medical Engineering at New Electronics Products",
+      description: "Working at New Electronics Products under Zoltan Kellerman, Rolf Schild developed a phono cardiograph heart sound recorder, helped develop an early heart lung machine for polio patients with Hammersmith Hospital, and invented a catheter based pressure transducer, later adapted to measure aircraft engine airflow for Hawker Siddeley.",
+      people: ["rolf-schild-obe"],
+      places: [],
+      story: "rolf-schild",
+      sourceCount: 2
+    },
+    {
+      id: "founds-se-technology-1950s",
+      year: 1951,
+      date: "Early 1950s",
+      title: "Founds a Pressure Transducer Company With Peter Epstein",
+      description: "In the early 1950s, Rolf Schild founded a company with business partner Peter Epstein to develop pressure transducers. Sources disagree on its name &mdash; one calls it SE Technology, another SE Laboratories &mdash; and this archive has not been able to resolve which is correct.",
+      people: ["rolf-schild-obe"],
+      places: [],
+      story: "rolf-schild",
+      sourceCount: 2
+    },
+    {
+      id: "huntleigh-technology-1973-1975",
+      year: 1973,
+      date: "1973&ndash;1975",
+      title: "Hymatic Engineering Becomes Huntleigh Technology PLC",
+      description: "In 1973, Rolf Schild acquired control of Hymatic Engineering, a maker of military and aerospace components. In 1975, Hymatic merged into the Huntleigh Group, a shell company on the Unlisted Securities Market, becoming Huntleigh Technology PLC, based in Luton. The Schild family remained the largest shareholder, and the company won three Queen&rsquo;s Awards for Export under his chairmanship.",
+      people: ["rolf-schild-obe"],
+      places: ["luton-england"],
+      story: "rolf-schild",
+      sourceCount: 2
+    },
+    {
+      id: "sardinia-kidnapping-1979",
+      year: 1979,
+      date: "August 1979",
+      title: "Kidnapped for Ransom in Sardinia",
+      description: "While on holiday in Sardinia, Rolf Schild, his wife Daphne, and their teenage daughter were kidnapped for ransom by a gang calling itself Red Guerrilla &mdash; one of more than a dozen kidnappings on the island that year.",
+      people: ["rolf-schild-obe"],
+      places: ["sardinia-italy"],
+      story: "rolf-schild",
+      sourceCount: 3
+    },
+    {
+      id: "rolf-released-1979",
+      year: 1979,
+      date: "September 1979",
+      title: "Rolf Released After Roughly Sixteen Days",
+      description: "Rolf Schild was released roughly sixteen days after the kidnapping began.",
+      people: ["rolf-schild-obe"],
+      places: ["sardinia-italy"],
+      story: "rolf-schild",
+      sourceCount: 2
+    },
+    {
+      id: "family-released-1980",
+      year: 1980,
+      date: "January to March 1980",
+      title: "Daphne and Their Daughter Released",
+      description: "Daphne Schild was released in January 1980 after a ransom payment. Their daughter, whose name is recorded as both Annabelle and Annabel across sources, was released in March 1980, days after a family approved public appeal from Pope John Paul II helped break a news blackout. Ransom figures vary across sources at each stage, with a total of &pound;220,000 recorded.",
+      people: ["rolf-schild-obe"],
+      places: ["sardinia-italy"],
+      story: "rolf-schild",
+      sourceCount: 3
+    },
+    {
+      id: "kidnappers-convicted-1982",
+      year: 1982,
+      date: "1982",
+      title: "Thirteen Convicted for the Kidnapping",
+      description: "In 1982, thirteen people were convicted and jailed for the kidnapping.",
+      people: ["rolf-schild-obe"],
+      places: ["sardinia-italy"],
+      story: "rolf-schild",
+      sourceCount: 1
+    },
+    {
+      id: "obe-1997",
+      year: 1997,
+      date: "1997",
+      title: "Appointed OBE",
+      description: "Rolf Schild was appointed OBE for his achievements in medical design.",
+      people: ["rolf-schild-obe"],
+      places: [],
+      story: "rolf-schild",
+      sourceCount: 1
+    },
+    {
+      id: "death-rolf-2003",
+      year: 2003,
+      date: "2003",
+      title: "Death of Rolf Schild",
+      description: "Rolf Schild died in 2003, at the age of seventy nine.",
+      people: ["rolf-schild-obe"],
+      places: [],
+      story: "rolf-schild",
       sourceCount: 1
     }
   ],
@@ -1718,6 +1942,42 @@ window.HistoryData = {
       pendingNote: "No rights cleared photograph of Gina Schild Knowles has yet been secured for this archive. This record is a placeholder rather than a guess at what such a photograph might show.",
       transcription: "This record is reserved for a photograph of Gina Schild Knowles at Houston Motorsports Park, should a rights cleared image be located.",
       sourceCount: 0
+    },
+    "rolf-schild-obituary-telegraph": {
+      id: "rolf-schild-obituary-telegraph",
+      title: "Obituary &mdash; Rolf Schild, The Telegraph (Scan Pending)",
+      type: "Obituary",
+      date: "April 17, 2003",
+      people: ["rolf-schild-obe"],
+      place: "luton-england",
+      hasImage: false,
+      pendingNote: "The Telegraph published Rolf Schild&rsquo;s obituary on April 17, 2003. No rights cleared scan or reproduction of the obituary text is stored here; it is cited directly as a source below rather than reproduced.",
+      transcription: "This record is reserved for a rights cleared scan of The Telegraph&rsquo;s April 17, 2003 obituary of Rolf Schild, should one become available. The obituary itself is cited directly as a source for this story.",
+      sourceCount: 1
+    },
+    "rolf-schild-portrait-pending": {
+      id: "rolf-schild-portrait-pending",
+      title: "Portrait of Rolf Schild (Photograph Pending)",
+      type: "Portrait Photograph",
+      date: "20th century",
+      people: ["rolf-schild-obe"],
+      place: "luton-england",
+      hasImage: false,
+      pendingNote: "No rights cleared photograph of Rolf Schild has yet been secured for this archive. This record is a placeholder rather than a guess at what such a photograph might show.",
+      transcription: "This record is reserved for a rights cleared portrait of Rolf Schild, should one become available.",
+      sourceCount: 0
+    },
+    "sardinia-kidnapping-press-pending": {
+      id: "sardinia-kidnapping-press-pending",
+      title: "Press Coverage of the 1979 Sardinia Kidnapping (Images Pending)",
+      type: "Press Photograph",
+      date: "1979&ndash;1980",
+      people: ["rolf-schild-obe"],
+      place: "sardinia-italy",
+      hasImage: false,
+      pendingNote: "Contemporary press photographs of the 1979 Sardinia kidnapping and its aftermath are known to exist through wire services and period newspapers, but no rights cleared image has yet been secured for this archive.",
+      transcription: "This record is reserved for a rights cleared press photograph documenting the 1979 Sardinia kidnapping, should one become available. Contemporary newspaper and radio coverage of the case is cited directly as sources for this story.",
+      sourceCount: 3
     }
   },
 
@@ -2081,6 +2341,54 @@ window.HistoryData = {
       title: "MyRacePass track profile, Houston Motorsports Park",
       note: "Racing schedule platform confirming Houston Motorsports Park's three eighths mile asphalt oval configuration.",
       status: "confirmed"
+    },
+    "s-wikipedia-rolf-schild": {
+      id: "s-wikipedia-rolf-schild",
+      title: "Wikipedia, &ldquo;Rolf Schild&rdquo;",
+      note: "General biographical overview. Cross reference only, not used as a primary source.",
+      status: "confirmed"
+    },
+    "s-telegraph-obituary-rolf": {
+      id: "s-telegraph-obituary-rolf",
+      title: "The Telegraph, obituary of Rolf Schild, April 17, 2003",
+      note: "Primary obituary source for Rolf Schild&rsquo;s career, engineering work, and Huntleigh Technology chairmanship. Not reproduced here; cited only.",
+      status: "confirmed"
+    },
+    "s-referenceforbusiness-huntleigh": {
+      id: "s-referenceforbusiness-huntleigh",
+      title: "ReferenceForBusiness.com, Huntleigh Technology PLC company history",
+      note: "Company history source for the Hymatic acquisition and 1975 Huntleigh Group merger.",
+      status: "confirmed"
+    },
+    "s-encyclopedia-huntleigh": {
+      id: "s-encyclopedia-huntleigh",
+      title: "Encyclopedia.com, Huntleigh Technology PLC profile",
+      note: "Company profile source for Huntleigh Technology PLC&rsquo;s growth and export awards.",
+      status: "confirmed"
+    },
+    "s-ajr-journal-2021": {
+      id: "s-ajr-journal-2021",
+      title: "AJR Journal (Association of Jewish Refugees), August 2021",
+      note: "Source for Rolf Schild&rsquo;s childhood in Cologne, Kindertransport journey, and family losses.",
+      status: "confirmed"
+    },
+    "s-csmonitor-1980": {
+      id: "s-csmonitor-1980",
+      title: "Christian Science Monitor, &ldquo;Quiet Appeals Free Daughter,&rdquo; March 1980",
+      note: "Contemporary press source for the release of Rolf Schild&rsquo;s daughter in March 1980.",
+      status: "confirmed"
+    },
+    "s-washingtonpost-1979": {
+      id: "s-washingtonpost-1979",
+      title: "Washington Post, &ldquo;Italy Sends Specialist To Halt Kidnapings Terrorizing Sardinia,&rdquo; August 1979",
+      note: "Contemporary press source for the wave of Sardinia kidnappings in 1979, including the Schild family&rsquo;s case.",
+      status: "confirmed"
+    },
+    "s-lbc-irn-1979": {
+      id: "s-lbc-irn-1979",
+      title: "LBC/IRN radio archive, 1979",
+      note: "Contemporary British radio news archive covering the 1979 Sardinia kidnapping.",
+      status: "confirmed"
     }
   },
 
@@ -2163,7 +2471,22 @@ window.HistoryData = {
     "darlington-raceway-context-2003": ["s-img-darlington-raceway-2003"],
     "jerry-schild-nascar-record-pending": ["s-wikipedia-jerry-schild", "s-legacy-jerry-schild-obit"],
     "jerry-schild-racing-photo-pending": ["s-legacy-jerry-schild-obit"],
-    "gina-schild-knowles-photo-pending": ["s-nascar-gina-knowles"]
+    "gina-schild-knowles-photo-pending": ["s-nascar-gina-knowles"],
+    "birth-rolf-1924": ["s-ajr-journal-2021", "s-wikipedia-rolf-schild"],
+    "kindertransport-1939": ["s-ajr-journal-2021", "s-wikipedia-rolf-schild"],
+    "isle-of-man-internment-1940": ["s-ajr-journal-2021"],
+    "parents-murdered-chelmno-1942": ["s-ajr-journal-2021"],
+    "medical-engineering-1950s": ["s-telegraph-obituary-rolf", "s-ajr-journal-2021"],
+    "founds-se-technology-1950s": ["s-telegraph-obituary-rolf", "s-referenceforbusiness-huntleigh"],
+    "huntleigh-technology-1973-1975": ["s-referenceforbusiness-huntleigh", "s-encyclopedia-huntleigh"],
+    "sardinia-kidnapping-1979": ["s-washingtonpost-1979", "s-telegraph-obituary-rolf", "s-lbc-irn-1979"],
+    "rolf-released-1979": ["s-telegraph-obituary-rolf", "s-lbc-irn-1979"],
+    "family-released-1980": ["s-csmonitor-1980", "s-telegraph-obituary-rolf", "s-wikipedia-rolf-schild"],
+    "kidnappers-convicted-1982": ["s-telegraph-obituary-rolf"],
+    "obe-1997": ["s-telegraph-obituary-rolf"],
+    "death-rolf-2003": ["s-telegraph-obituary-rolf"],
+    "rolf-schild-obituary-telegraph": ["s-telegraph-obituary-rolf"],
+    "sardinia-kidnapping-press-pending": ["s-washingtonpost-1979", "s-csmonitor-1980", "s-lbc-irn-1979"]
   },
 
   mysteries: [
@@ -2222,6 +2545,14 @@ window.HistoryData = {
       evidence: "Family accounts describe J T Schild as part of the next generation of this family's racers at Houston area tracks.",
       unknown: "An independent, published source confirming his specific results, car number, or years racing has not yet been located, so no specific statistics are presented for him in this story.",
       people: ["jt-schild"]
+    },
+    {
+      id: "rolf-schild-lineage",
+      question: "Is Rolf Schild connected to our direct Schild family line?",
+      status: "researching",
+      evidence: "Rolf Schild&rsquo;s life, engineering career, and the 1979 Sardinia kidnapping are documented across Wikipedia, his Telegraph obituary, company histories of Huntleigh Technology, and contemporary press coverage.",
+      unknown: "A direct genealogical connection between his German Schild family and the family line documented elsewhere on this site has not yet been established.",
+      people: ["rolf-schild-obe"]
     }
   ]
 };
