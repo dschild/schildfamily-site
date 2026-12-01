@@ -1,0 +1,35 @@
+/* Seasonal layer for the home hero only. Remove with the matching HTML. */
+.hero--christmas {
+  background:
+    radial-gradient(640px 380px at 84% 0%, #2b3a2d 0%, transparent 75%),
+    radial-gradient(720px 420px at 16% 0%, rgba(169, 129, 47, .17), transparent 65%),
+    var(--charcoal);
+}
+
+.christmas-note {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: clamp(.38rem, 2vw, .85rem);
+  width: fit-content;
+  max-width: 100%;
+  margin: 1.55rem auto 0;
+  padding: .7rem 0;
+  border-block: 1px solid rgba(199, 154, 66, .42);
+  color: #f3dfb1;
+  font: 500 italic clamp(1rem, 2.2vw, 1.2rem)/1.35 var(--serif);
+  text-align: center;
+}
+
+.christmas-note__sprig {
+  flex: 0 0 auto;
+  width: clamp(1.4rem, 5vw, 3rem);
+  height: auto;
+  color: #a6b48f;
+}
+
+.christmas-note__sprig:last-child { transform: scaleX(-1); }
+
+@media (min-width: 860px) {
+  .christmas-note { margin-inline: 0; }
+}
