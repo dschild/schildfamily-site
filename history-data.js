@@ -15,6 +15,41 @@
 window.HistoryData = {
 
   people: {
+    "alfred-schild": {
+      "id": "alfred-schild",
+      "name": "Alfred Ernst Schild",
+      "years": "1921&ndash;1977",
+      "birthPlace": "Istanbul, Turkey",
+      "role": "Mathematical Physicist &middot; Wider Schild Story",
+      "wideStory": true,
+      "summary": "From wartime internment to a research center in Texas, Alfred Schild helped make the geometry of Einstein’s theory easier to work with and to teach.",
+      "stories": [
+        "alfred-schild"
+      ],
+      "places": [
+        "istanbul-turkey",
+        "pittsburgh-pennsylvania",
+        "austin-texas",
+        "downers-grove-illinois",
+        "toronto-canada"
+      ],
+      "events": [
+        "alfred-born-1921",
+        "alfred-wartime-studies",
+        "alfred-phd-1946",
+        "alfred-carnegie-1946",
+        "alfred-austin-1957",
+        "alfred-center-1962",
+        "alfred-kerr-1965",
+        "alfred-ladder-1970",
+        "alfred-death-1977"
+      ],
+      "documents": [
+        "alfred-portrait-pending",
+        "alfred-toronto-thesis-pending",
+        "alfred-nyt-obituary-pending"
+      ]
+    },
     "august-schild": {
       id: "august-schild",
       name: "August Schild",
@@ -347,6 +382,76 @@ window.HistoryData = {
   },
 
   places: {
+    "istanbul-turkey": {
+      "id": "istanbul-turkey",
+      "name": "Istanbul, Turkey",
+      "region": "Turkey",
+      "context": "wider-schild-story",
+      "wideStory": true,
+      "summary": "Alfred Ernst Schild was born in Istanbul on September 7, 1921. His birthplace is documented in the UT memorial; this archive has not obtained a civil birth record.",
+      "people": [
+        "alfred-schild"
+      ],
+      "stories": [
+        "alfred-schild"
+      ],
+      "events": [
+        "alfred-born-1921"
+      ]
+    },
+    "pittsburgh-pennsylvania": {
+      "id": "pittsburgh-pennsylvania",
+      "name": "Pittsburgh, Pennsylvania",
+      "region": "Pennsylvania, United States",
+      "context": "wider-schild-story",
+      "wideStory": true,
+      "summary": "Schild joined the Carnegie Institute of Technology in 1946 and stayed until 1957. The archival finding aid covers work from this period.",
+      "people": [
+        "alfred-schild"
+      ],
+      "stories": [
+        "alfred-schild"
+      ],
+      "events": [
+        "alfred-carnegie-1946"
+      ]
+    },
+    "austin-texas": {
+      "id": "austin-texas",
+      "name": "Austin, Texas",
+      "region": "Texas, United States",
+      "context": "wider-schild-story",
+      "wideStory": true,
+      "summary": "Schild joined the University of Texas in 1957 and established its Center for Relativity Theory in 1962. His career in Austin is not evidence of kinship with the Texas Schild line.",
+      "people": [
+        "alfred-schild"
+      ],
+      "stories": [
+        "alfred-schild"
+      ],
+      "events": [
+        "alfred-austin-1957",
+        "alfred-center-1962",
+        "alfred-kerr-1965"
+      ]
+    },
+    "downers-grove-illinois": {
+      "id": "downers-grove-illinois",
+      "name": "Downers Grove, Illinois",
+      "region": "Illinois, United States",
+      "context": "wider-schild-story",
+      "wideStory": true,
+      "summary": "Schild died here on May 24, 1977, during his 1976–77 appointment at Argonne. Downers Grove is the place of death, not the stated location of the laboratory.",
+      "people": [
+        "alfred-schild"
+      ],
+      "stories": [
+        "alfred-schild"
+      ],
+      "events": [
+        "alfred-death-1977"
+      ]
+    },
     "fredericksburg-texas": {
       id: "fredericksburg-texas",
       name: "Fredericksburg, Texas",
@@ -555,9 +660,9 @@ window.HistoryData = {
       context: "wider-schild-story",
       wideStory: true,
       summary: "The city where Erwin Schild resumed his studies after his release from internment in 1942, was ordained as a rabbi, led Adath Israel Congregation for more than forty years, and died on January 6, 2024, at the age of 103. This entry describes the wider city, and is not evidence of a direct family connection.",
-      people: ["erwin-schild-rabbi"],
-      stories: ["erwin-schild"],
-      events: ["ordained-rabbi-erwin", "joins-adath-israel-1947", "retires-adath-israel-1989", "order-of-canada-2001", "death-erwin-2024"]
+      people: ["erwin-schild-rabbi", "alfred-schild"],
+      stories: ["erwin-schild", "alfred-schild"],
+      events: ["ordained-rabbi-erwin", "joins-adath-israel-1947", "retires-adath-israel-1989", "order-of-canada-2001", "death-erwin-2024", "alfred-phd-1946"]
     },
     "adath-israel-congregation": {
       id: "adath-israel-congregation",
@@ -672,6 +777,41 @@ window.HistoryData = {
   },
 
   stories: {
+    "alfred-schild": {
+      "id": "alfred-schild",
+      "title": "Alfred Schild: A Life in Relativity",
+      "subtitle": "From Istanbul to the University of Texas",
+      "dateRange": "1921&ndash;1977",
+      "location": "Istanbul &middot; Toronto &middot; Austin",
+      "wideStory": true,
+      "teaser": "From wartime internment to a research center in Texas, Alfred Schild helped make the geometry of Einstein’s theory easier to work with and to teach.",
+      "people": [
+        "alfred-schild"
+      ],
+      "places": [
+        "istanbul-turkey",
+        "pittsburgh-pennsylvania",
+        "austin-texas",
+        "downers-grove-illinois",
+        "toronto-canada"
+      ],
+      "events": [
+        "alfred-born-1921",
+        "alfred-wartime-studies",
+        "alfred-phd-1946",
+        "alfred-carnegie-1946",
+        "alfred-austin-1957",
+        "alfred-center-1962",
+        "alfred-kerr-1965",
+        "alfred-ladder-1970",
+        "alfred-death-1977"
+      ],
+      "documents": [
+        "alfred-portrait-pending",
+        "alfred-toronto-thesis-pending",
+        "alfred-nyt-obituary-pending"
+      ]
+    },
     "early-schilds-fredericksburg": {
       id: "early-schilds-fredericksburg",
       title: "The Schilds of Early Fredericksburg",
@@ -769,6 +909,137 @@ window.HistoryData = {
   },
 
   events: [
+    {
+      "id": "alfred-born-1921",
+      "year": 1921,
+      "date": "September 7, 1921",
+      "title": "Alfred Schild Born in Istanbul",
+      "description": "Alfred Ernst Schild was born in Istanbul to German-speaking parents.",
+      "people": [
+        "alfred-schild"
+      ],
+      "places": [
+        "istanbul-turkey"
+      ],
+      "story": "alfred-schild",
+      "sourceCount": 3
+    },
+    {
+      "id": "alfred-wartime-studies",
+      "year": 1939,
+      "date": "Second World War",
+      "title": "Wartime Internment Interrupts Studies",
+      "description": "Schild was studying in England when the war began. Sources differ in how they describe the location and sequence of his internment and transfer to Canada.",
+      "people": [
+        "alfred-schild"
+      ],
+      "places": [],
+      "story": "alfred-schild",
+      "sourceCount": 3
+    },
+    {
+      "id": "alfred-phd-1946",
+      "year": 1946,
+      "date": "1946",
+      "title": "Doctorate in Toronto",
+      "description": "Schild earned his doctorate at the University of Toronto under Leopold Infeld.",
+      "people": [
+        "alfred-schild"
+      ],
+      "places": [
+        "toronto-canada"
+      ],
+      "story": "alfred-schild",
+      "sourceCount": 3
+    },
+    {
+      "id": "alfred-carnegie-1946",
+      "year": 1946,
+      "date": "1946",
+      "title": "Joins Carnegie Tech",
+      "description": "Schild began teaching at the Carnegie Institute of Technology in Pittsburgh.",
+      "people": [
+        "alfred-schild"
+      ],
+      "places": [
+        "pittsburgh-pennsylvania"
+      ],
+      "story": "alfred-schild",
+      "sourceCount": 2
+    },
+    {
+      "id": "alfred-austin-1957",
+      "year": 1957,
+      "date": "1957",
+      "title": "Moves to the University of Texas",
+      "description": "Schild arrived at the University of Texas as a professor of mathematics.",
+      "people": [
+        "alfred-schild"
+      ],
+      "places": [
+        "austin-texas"
+      ],
+      "story": "alfred-schild",
+      "sourceCount": 2
+    },
+    {
+      "id": "alfred-center-1962",
+      "year": 1962,
+      "date": "1962",
+      "title": "Establishes the Center for Relativity Theory",
+      "description": "Schild founded the Austin research center and directed it until 1972.",
+      "people": [
+        "alfred-schild"
+      ],
+      "places": [
+        "austin-texas"
+      ],
+      "story": "alfred-schild",
+      "sourceCount": 3
+    },
+    {
+      "id": "alfred-kerr-1965",
+      "year": 1965,
+      "date": "1965",
+      "title": "Kerr and Schild Publish Joint Work",
+      "description": "Roy Kerr and Alfred Schild published work on solutions of Einstein’s gravitational field equations.",
+      "people": [
+        "alfred-schild"
+      ],
+      "places": [
+        "austin-texas"
+      ],
+      "story": "alfred-schild",
+      "sourceCount": 2
+    },
+    {
+      "id": "alfred-ladder-1970",
+      "year": 1970,
+      "date": "1970",
+      "title": "Schild’s Ladder",
+      "description": "The authors of Gravitation trace the geometric construction to Schild’s January 1970 Princeton seminar.",
+      "people": [
+        "alfred-schild"
+      ],
+      "places": [],
+      "story": "alfred-schild",
+      "sourceCount": 2
+    },
+    {
+      "id": "alfred-death-1977",
+      "year": 1977,
+      "date": "May 24, 1977",
+      "title": "Alfred Schild Dies in Illinois",
+      "description": "Schild died in Downers Grove at 55 while holding an appointment at Argonne.",
+      "people": [
+        "alfred-schild"
+      ],
+      "places": [
+        "downers-grove-illinois"
+      ],
+      "story": "alfred-schild",
+      "sourceCount": 3
+    },
     {
       id: "land-deed-1854",
       year: 1854,
@@ -1426,6 +1697,48 @@ window.HistoryData = {
   ],
 
   archive: {
+    "alfred-portrait-pending": {
+      "id": "alfred-portrait-pending",
+      "title": "Portrait of Alfred Schild (Photograph Pending)",
+      "type": "Portrait Photograph",
+      "date": "20th century",
+      "people": [
+        "alfred-schild"
+      ],
+      "place": "austin-texas",
+      "hasImage": false,
+      "pendingNote": "A portrait is shown by UT Physics History. This archive has not cleared publication rights and does not reproduce it.",
+      "transcription": "This record is a placeholder; no scan or photograph is reproduced.",
+      "sourceCount": 1
+    },
+    "alfred-toronto-thesis-pending": {
+      "id": "alfred-toronto-thesis-pending",
+      "title": "University of Toronto Thesis (Copy Pending)",
+      "type": "Academic Record",
+      "date": "1946",
+      "people": [
+        "alfred-schild"
+      ],
+      "place": "toronto-canada",
+      "hasImage": false,
+      "pendingNote": "The Briscoe Center finding aid lists a doctoral manuscript. A verified copy and permission to reproduce it are pending.",
+      "transcription": "This record is a placeholder; no scan or photograph is reproduced.",
+      "sourceCount": 1
+    },
+    "alfred-nyt-obituary-pending": {
+      "id": "alfred-nyt-obituary-pending",
+      "title": "New York Times Obituary (Scan Pending)",
+      "type": "Obituary",
+      "date": "May 25, 1977",
+      "people": [
+        "alfred-schild"
+      ],
+      "place": "downers-grove-illinois",
+      "hasImage": false,
+      "pendingNote": "A published excerpt can be consulted at UT Physics History. The full obituary and any reproduction rights are pending.",
+      "transcription": "This record is a placeholder; no scan or photograph is reproduced.",
+      "sourceCount": 1
+    },
     "census-1860": {
       id: "census-1860",
       title: "1860 United States Census — Fredericksburg, Gillespie County, Texas",
@@ -1982,6 +2295,90 @@ window.HistoryData = {
   },
 
   sources: {
+    "s-alfred-ut": {
+      "id": "s-alfred-ut",
+      "title": "UT Physics History, Alfred Ernst Schild",
+      "url": "https://utphysicshistory.net/AlfredSchild.html",
+      "note": "Faculty memorial and career profile: dates, wartime account, Toronto, Carnegie Tech, Austin and Argonne. <a href=\"https://utphysicshistory.net/AlfredSchild.html\" target=\"_blank\" rel=\"noopener\">Read citation</a>",
+      "status": "confirmed"
+    },
+    "s-alfred-nyt": {
+      "id": "s-alfred-nyt",
+      "title": "The New York Times, obituary, May 25, 1977",
+      "url": "https://utphysicshistory.net/AlfredSchild.html",
+      "note": "Contemporary obituary excerpt reproduced by UT Physics History; the full newspaper text was not reviewed. <a href=\"https://utphysicshistory.net/AlfredSchild.html\" target=\"_blank\" rel=\"noopener\">Read citation</a>",
+      "status": "confirmed"
+    },
+    "s-alfred-sch": {
+      "id": "s-alfred-sch",
+      "title": "E. L. Schucking, Alfred E. Schild, Physics Today 31(3), March 1978",
+      "url": "https://doi.org/10.1063/1.2994979",
+      "note": "Publisher record for the obituary. Full text not independently reviewed for this draft. <a href=\"https://doi.org/10.1063/1.2994979\" target=\"_blank\" rel=\"noopener\">Read citation</a>",
+      "status": "confirmed"
+    },
+    "s-alfred-sym": {
+      "id": "s-alfred-sym",
+      "title": "Engelbert Schücking, The First Texas Symposium on Relativistic Astrophysics, Physics Today (1989)",
+      "url": "https://physicstoday.aip.org/features/the-first-texas-symposium-on-relativistic-astrophysics",
+      "note": "A colleague’s firsthand recollection of the symposium and Schild’s Viennese Jewish background. <a href=\"https://physicstoday.aip.org/features/the-first-texas-symposium-on-relativistic-astrophysics\" target=\"_blank\" rel=\"noopener\">Read citation</a>",
+      "status": "confirmed"
+    },
+    "s-alfred-tsha": {
+      "id": "s-alfred-tsha",
+      "title": "Amanda Oren, Schild, Alfred, Handbook of Texas",
+      "url": "https://www.tshaonline.org/handbook/entries/schild-alfred",
+      "note": "Reference biography for chronology, German-speaking parents and the reported 1959 clock work. <a href=\"https://www.tshaonline.org/handbook/entries/schild-alfred\" target=\"_blank\" rel=\"noopener\">Read citation</a>",
+      "status": "confirmed"
+    },
+    "s-alfred-papers": {
+      "id": "s-alfred-papers",
+      "title": "Dolph Briscoe Center for American History, Alfred Schild Papers, 1915–1982",
+      "url": "https://txarchives.org/utcah/finding_aids/00480.xml",
+      "note": "Finding aid for graduate material, correspondence, teaching records and scientific work; an inventory, not a reproduction. <a href=\"https://txarchives.org/utcah/finding_aids/00480.xml\" target=\"_blank\" rel=\"noopener\">Read citation</a>",
+      "status": "confirmed"
+    },
+    "s-alfred-toronto": {
+      "id": "s-alfred-toronto",
+      "title": "Alfred Schild, A New Approach to Kinematic Cosmology, Physical Review (1945)",
+      "url": "https://doi.org/10.1103/PhysRev.68.250",
+      "note": "Original paper with Schild’s University of Toronto affiliation. <a href=\"https://doi.org/10.1103/PhysRev.68.250\" target=\"_blank\" rel=\"noopener\">Read citation</a>",
+      "status": "confirmed"
+    },
+    "s-alfred-clock": {
+      "id": "s-alfred-clock",
+      "title": "Alfred Schild, The Clock Paradox in Relativity Theory (1959)",
+      "url": "https://doi.org/10.1080/00029890.1959.11989234",
+      "note": "Original article, credited to UT and Hughes Aircraft Company; does not document building a clock at Carnegie Tech. <a href=\"https://doi.org/10.1080/00029890.1959.11989234\" target=\"_blank\" rel=\"noopener\">Read citation</a>",
+      "status": "confirmed"
+    },
+    "s-alfred-kerr": {
+      "id": "s-alfred-kerr",
+      "title": "R. P. Kerr and A. Schild, Some Algebraically Degenerate Solutions of Einstein’s Gravitational Field Equations (1965)",
+      "url": "https://doi.org/10.1090/psapm/017/0216846",
+      "note": "Joint publication documenting the signed collaboration. <a href=\"https://doi.org/10.1090/psapm/017/0216846\" target=\"_blank\" rel=\"noopener\">Read citation</a>",
+      "status": "confirmed"
+    },
+    "s-alfred-ladder": {
+      "id": "s-alfred-ladder",
+      "title": "Misner, Thorne and Wheeler, Gravitation (1973), §10.2 and Box 10.2",
+      "url": "https://press.princeton.edu/books/hardcover/9780691177793/gravitation",
+      "note": "The textbook describes Schild’s ladder and cites his unpublished January 19, 1970 Princeton seminar. <a href=\"https://press.princeton.edu/books/hardcover/9780691177793/gravitation\" target=\"_blank\" rel=\"noopener\">Read citation</a>",
+      "status": "confirmed"
+    },
+    "s-alfred-ed": {
+      "id": "s-alfred-ed",
+      "title": "A. Krasiński and others, Editorial note to Kerr and Schild (2009)",
+      "url": "https://users.camk.edu.pl/akr/kerrschildedibio.grg.pdf",
+      "note": "Includes Kerr’s firsthand account of the collaboration and a biographical note reporting internment in Canada. <a href=\"https://users.camk.edu.pl/akr/kerrschildedibio.grg.pdf\" target=\"_blank\" rel=\"noopener\">Read citation</a>",
+      "status": "confirmed"
+    },
+    "s-alfred-wiki": {
+      "id": "s-alfred-wiki",
+      "title": "Wikipedia, Alfred Schild",
+      "url": "https://en.wikipedia.org/wiki/Alfred_Schild",
+      "note": "Cross-reference only, not a primary source. Not used as evidence for timeline events. <a href=\"https://en.wikipedia.org/wiki/Alfred_Schild\" target=\"_blank\" rel=\"noopener\">Read citation</a>",
+      "status": "confirmed"
+    },
     "s-census-1860": {
       id: "s-census-1860",
       title: "1860 U.S. Federal Census, Fredericksburg, Gillespie County, Texas",
@@ -2393,6 +2790,56 @@ window.HistoryData = {
   },
 
   eventSources: {
+    "alfred-born-1921": [
+      "s-alfred-ut",
+      "s-alfred-tsha",
+      "s-alfred-sym"
+    ],
+    "alfred-wartime-studies": [
+      "s-alfred-ut",
+      "s-alfred-ed",
+      "s-alfred-tsha"
+    ],
+    "alfred-phd-1946": [
+      "s-alfred-ut",
+      "s-alfred-ed",
+      "s-alfred-papers"
+    ],
+    "alfred-carnegie-1946": [
+      "s-alfred-ut",
+      "s-alfred-papers"
+    ],
+    "alfred-austin-1957": [
+      "s-alfred-ut",
+      "s-alfred-papers"
+    ],
+    "alfred-center-1962": [
+      "s-alfred-ut",
+      "s-alfred-nyt",
+      "s-alfred-papers"
+    ],
+    "alfred-kerr-1965": [
+      "s-alfred-kerr",
+      "s-alfred-ed"
+    ],
+    "alfred-ladder-1970": [
+      "s-alfred-ladder",
+      "s-alfred-ut"
+    ],
+    "alfred-death-1977": [
+      "s-alfred-ut",
+      "s-alfred-nyt",
+      "s-alfred-tsha"
+    ],
+    "alfred-portrait-pending": [
+      "s-alfred-ut"
+    ],
+    "alfred-toronto-thesis-pending": [
+      "s-alfred-papers"
+    ],
+    "alfred-nyt-obituary-pending": [
+      "s-alfred-nyt"
+    ],
     "land-deed-1854": ["s-land-deed-1854"],
     "census-1860": ["s-census-1860"],
     "postmaster-1868": ["s-postmaster"],
@@ -2490,6 +2937,16 @@ window.HistoryData = {
   },
 
   mysteries: [
+    {
+      "id": "alfred-schild-lineage",
+      "question": "Is Alfred Schild connected to the Texas Schild family line?",
+      "status": "researching",
+      "evidence": "University and published records document Alfred’s life and work but do not connect him to the Texas family. Birth, marriage, immigration and household records would be the next evidence to seek.",
+      "unknown": "This archive has not established a genealogical link between Alfred’s family and the Texas Schild line documented elsewhere on this site. A shared surname and a career in Texas do not establish kinship. This is an open research question, not a documented fact.",
+      "people": [
+        "alfred-schild"
+      ]
+    },
     {
       id: "august-theodor-brothers",
       question: "Were August and Theodor Schild brothers?",
