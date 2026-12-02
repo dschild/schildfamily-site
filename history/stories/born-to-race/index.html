@@ -63,28 +63,61 @@
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "Article",
-  "headline": "Born to Race",
-  "description": "A wider Schild surname story: from a Houston amusement park track to a NASCAR Cup season and a track of their own, racing became a tradition this Texas Schild family passed down across four generations.",
-  "url": "https://schildfamily.com/history/stories/born-to-race/",
-  "author": {
-    "@type": "Organization",
-    "name": "The Schild Family Archive",
-    "url": "https://schildfamily.com/",
-    "logo": "https://schildfamily.com/assets/shield.svg"
-  },
-  "publisher": {
-    "@type": "Organization",
-    "name": "The Schild Family Archive",
-    "url": "https://schildfamily.com/",
-    "logo": "https://schildfamily.com/assets/shield.svg"
-  },
-  "image": "https://schildfamily.com/assets/social/social-born-to-race-story.jpg"
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "Born to Race",
+      "description": "A wider Schild surname story: from a Houston amusement park track to a NASCAR Cup season and a track of their own, racing became a tradition this Texas Schild family passed down across four generations.",
+      "url": "https://schildfamily.com/history/stories/born-to-race/",
+      "author": {
+        "@type": "Organization",
+        "name": "The Schild Family Archive",
+        "url": "https://schildfamily.com/",
+        "logo": "https://schildfamily.com/assets/shield.svg"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "The Schild Family Archive",
+        "url": "https://schildfamily.com/",
+        "logo": "https://schildfamily.com/assets/shield.svg"
+      },
+      "image": "https://schildfamily.com/assets/social/social-born-to-race-story.jpg"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://schildfamily.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "History",
+          "item": "https://schildfamily.com/history/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Stories",
+          "item": "https://schildfamily.com/history/stories/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "Born to Race",
+          "item": "https://schildfamily.com/history/stories/born-to-race/"
+        }
+      ]
+    }
+  ]
 }
 </script>
 <!-- /SCHEMA.ORG STRUCTURED DATA -->
 </head>
-<body>
+<body class="h-story-page">
 <a class="skip-link" href="#main">Skip to content</a>
 
 <header class="site-header">
@@ -100,17 +133,17 @@
     </button>
     <nav class="site-nav" id="site-nav" aria-label="Primary">
       <a href="/">Home</a>
-      <a href="/#the-name">The Schild Name</a>
+      <a href="/the-schild-name/">The Schild Name</a>
       <a href="/history/" aria-current="page">History</a>
       <a href="/#merchandise">Merchandise</a>
-      <a href="/#contribute">Contribute</a>
+      <a class="nav-contribute" href="/#contribute">Contribute</a>
     </nav>
   </div>
 </header>
 
 <section class="h-hero">
   <div class="h-hero-inner">
-    <p class="h-breadcrumb"><a href="/history/">History</a><span aria-hidden="true">/</span><a href="/history/stories/">Stories</a><span aria-hidden="true">/</span><span class="current">Born to Race</span></p>
+    <nav class="h-breadcrumb" aria-label="Breadcrumb"><a href="/history/">History</a><span aria-hidden="true">/</span><a href="/history/stories/">Stories</a><span aria-hidden="true">/</span><span class="current" aria-current="page">Born to Race</span></nav>
     <span class="eyebrow">1950s&ndash;Present &middot; Houston, Texas</span>
     <h1>Born to Race</h1>
     <p>Four Generations of the Schild Family on Texas Tracks</p>
@@ -370,20 +403,20 @@
             <button type="button" class="btn-ghost" data-viewer="jerry-schild-obituary">View Record</button>
           </div>
         </div>
-        <div class="h-archive-card">
+        <div class="h-archive-card h-archive-card-pending">
           <span class="h-archive-thumb" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><rect x="4" y="3" width="16" height="18" rx="1.4" stroke="currentColor" stroke-width="1.6"/><path d="M8 8h8M8 12h8M8 16h5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></span>
           <div>
             <p class="h-archive-type">Race Record</p>
             <h3 class="h-archive-title">Jerry Schild&rsquo;s 1974 NASCAR Season Record</h3>
-            <button type="button" class="btn-ghost" data-viewer="jerry-schild-nascar-record-pending">View Record</button>
+            <button type="button" class="btn-ghost" data-viewer="jerry-schild-nascar-record-pending">Read archive note</button>
           </div>
         </div>
-        <div class="h-archive-card">
+        <div class="h-archive-card h-archive-card-pending">
           <span class="h-archive-thumb" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M4 20V6l8-3 8 3v14" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M4 20h16M9 20v-6h6v6" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg></span>
           <div>
             <p class="h-archive-type">Historical Photograph</p>
             <h3 class="h-archive-title">The Skyrocket Roller Coaster, Playland Park, Houston</h3>
-            <button type="button" class="btn-ghost" data-viewer="playland-park-context-pending">View Record</button>
+            <button type="button" class="btn-ghost" data-viewer="playland-park-context-pending">Read archive note</button>
           </div>
         </div>
         <div class="h-archive-card">
@@ -394,20 +427,20 @@
             <button type="button" class="btn-ghost" data-viewer="darlington-raceway-context-2003">View Record</button>
           </div>
         </div>
-        <div class="h-archive-card">
+        <div class="h-archive-card h-archive-card-pending">
           <span class="h-archive-thumb" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><rect x="4" y="3" width="16" height="18" rx="1.4" stroke="currentColor" stroke-width="1.6"/><path d="M8 8h8M8 12h8M8 16h5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></span>
           <div>
             <p class="h-archive-type">Racing Photograph</p>
             <h3 class="h-archive-title">Jerry Schild in Victory Lane (Photographs Pending)</h3>
-            <button type="button" class="btn-ghost" data-viewer="jerry-schild-racing-photo-pending">View Record</button>
+            <button type="button" class="btn-ghost" data-viewer="jerry-schild-racing-photo-pending">Read archive note</button>
           </div>
         </div>
-        <div class="h-archive-card">
+        <div class="h-archive-card h-archive-card-pending">
           <span class="h-archive-thumb" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><rect x="4" y="3" width="16" height="18" rx="1.4" stroke="currentColor" stroke-width="1.6"/><path d="M8 8h8M8 12h8M8 16h5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></span>
           <div>
             <p class="h-archive-type">Portrait Photograph</p>
             <h3 class="h-archive-title">Gina Schild Knowles at Houston Motorsports Park (Photograph Pending)</h3>
-            <button type="button" class="btn-ghost" data-viewer="gina-schild-knowles-photo-pending">View Record</button>
+            <button type="button" class="btn-ghost" data-viewer="gina-schild-knowles-photo-pending">Read archive note</button>
           </div>
         </div>
       </div>
@@ -418,9 +451,28 @@
       <button type="button" class="h-source-trigger" data-sources="s-wikipedia-jerry-schild,s-legacy-jerry-schild-obit,s-nascar-gina-knowles,s-shorttrack-scene-hmp,s-nascar-mason-mitchell,s-wikipedia-playland-park,s-chron-meyer-speedway,s-lonestar-speedzone-forum,s-wikipedia-space-city-300,s-hmp-official,s-myracepass-hmp,s-img-playland-park-skyrocket,s-img-darlington-raceway-2003,s-williston-herald-jerry-schild">14 Sources for this story</button>
     </div>
   </section>
+  <section class="section h-more-stories" aria-labelledby="more-stories">
+    <h2 id="more-stories">More stories</h2>
+    <div class="h-card-grid" data-related="more-stories" data-id="born-to-race">
+      <a class="h-story-card h-story-fallback" href="/history/stories/alfred-schild/">Alfred Schild: A Life in Relativity</a>
+      <a class="h-story-card h-story-fallback" href="/history/stories/rolf-schild/">From the Kindertransport to the Iron Lung</a>
+      <a class="h-story-card h-story-fallback" href="/history/stories/early-schilds-fredericksburg/">The Schilds of Early Fredericksburg</a>
+    </div>
+    <a class="h-browse-link" href="/history/stories/">Back to Stories <span aria-hidden="true">&rarr;</span></a>
+  </section>
 </main>
 
 <footer class="site-footer">
+  <nav class="footer-nav" aria-label="Footer">
+    <a href="/history/">History</a>
+    <a href="/history/stories/">Stories</a>
+    <a href="/history/timeline/">Timeline</a>
+    <a href="/history/people/">People</a>
+    <a href="/history/places/">Places</a>
+    <a href="/history/archive/">Archive</a>
+    <a href="/#contribute">Contribute</a>
+    <a href="/#merchandise">Shop</a>
+  </nav>
   <img class="footer-mark" src="/assets/shield.svg" alt="" width="20" height="23">
   <p>The Schild Family Archive &middot; a free, ongoing family history project.</p>
 </footer>

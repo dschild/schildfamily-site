@@ -45,15 +45,48 @@
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "Place",
-  "name": "Mediterranean Theater",
-  "description": "The World War II Mediterranean theater of operations where August W. Schild Jr.'s unit, the 376th Heavy Bombardment Group, was based.",
-  "url": "https://schildfamily.com/history/places/mediterranean-theater/",
-  "image": "https://schildfamily.com/assets/social/social-liberandos-story.jpg",
-  "containedInPlace": {
-    "@type": "AdministrativeArea",
-    "name": "World War II theater of operations"
-  }
+  "@graph": [
+    {
+      "@type": "Place",
+      "name": "Mediterranean Theater",
+      "description": "The World War II Mediterranean theater of operations where August W. Schild Jr.'s unit, the 376th Heavy Bombardment Group, was based.",
+      "url": "https://schildfamily.com/history/places/mediterranean-theater/",
+      "image": "https://schildfamily.com/assets/social/social-liberandos-story.jpg",
+      "containedInPlace": {
+        "@type": "AdministrativeArea",
+        "name": "World War II theater of operations"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://schildfamily.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "History",
+          "item": "https://schildfamily.com/history/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Places",
+          "item": "https://schildfamily.com/history/places/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "Mediterranean Theater",
+          "item": "https://schildfamily.com/history/places/mediterranean-theater/"
+        }
+      ]
+    }
+  ]
 }
 </script>
 <!-- /SCHEMA.ORG STRUCTURED DATA -->
@@ -74,17 +107,17 @@
     </button>
     <nav class="site-nav" id="site-nav" aria-label="Primary">
       <a href="/">Home</a>
-      <a href="/#the-name">The Schild Name</a>
+      <a href="/the-schild-name/">The Schild Name</a>
       <a href="/history/" aria-current="page">History</a>
       <a href="/#merchandise">Merchandise</a>
-      <a href="/#contribute">Contribute</a>
+      <a class="nav-contribute" href="/#contribute">Contribute</a>
     </nav>
   </div>
 </header>
 
 <section class="h-hero">
   <div class="h-hero-inner">
-    <p class="h-breadcrumb"><a href="/history/">History</a><span aria-hidden="true">/</span><a href="/history/places/">Places</a><span aria-hidden="true">/</span><span class="current">Mediterranean Theater</span></p>
+    <nav class="h-breadcrumb" aria-label="Breadcrumb"><a href="/history/">History</a><span aria-hidden="true">/</span><a href="/history/places/">Places</a><span aria-hidden="true">/</span><span class="current" aria-current="page">Mediterranean Theater</span></nav>
     <span class="eyebrow">World War II theater of operations &middot; Unit context, not a residence</span>
     <h1>Mediterranean Theater</h1>
     <p>The World War II theater spanning North Africa and Southern Europe where the 376th Heavy Bombardment Group &mdash; August W. Schild Jr.&rsquo;s unit &mdash; was based and flew combat operations.</p>
@@ -106,6 +139,16 @@
 </main>
 
 <footer class="site-footer">
+  <nav class="footer-nav" aria-label="Footer">
+    <a href="/history/">History</a>
+    <a href="/history/stories/">Stories</a>
+    <a href="/history/timeline/">Timeline</a>
+    <a href="/history/people/">People</a>
+    <a href="/history/places/">Places</a>
+    <a href="/history/archive/">Archive</a>
+    <a href="/#contribute">Contribute</a>
+    <a href="/#merchandise">Shop</a>
+  </nav>
   <img class="footer-mark" src="/assets/shield.svg" alt="" width="20" height="23">
   <p>The Schild Family Archive &middot; a free, ongoing family history project.</p>
 </footer>

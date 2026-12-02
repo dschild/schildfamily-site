@@ -52,28 +52,61 @@
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "Article",
-  "headline": "The Schilds of Early Fredericksburg",
-  "description": "Two Schild families appear beside one another in the 1860 census as German immigrants building new lives in the Texas Hill Country.",
-  "url": "https://schildfamily.com/history/stories/early-schilds-fredericksburg/",
-  "author": {
-    "@type": "Organization",
-    "name": "The Schild Family Archive",
-    "url": "https://schildfamily.com/",
-    "logo": "https://schildfamily.com/assets/shield.svg"
-  },
-  "publisher": {
-    "@type": "Organization",
-    "name": "The Schild Family Archive",
-    "url": "https://schildfamily.com/",
-    "logo": "https://schildfamily.com/assets/shield.svg"
-  },
-  "image": "https://schildfamily.com/assets/social/social-fredericksburg-story.jpg"
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "The Schilds of Early Fredericksburg",
+      "description": "Two Schild families appear beside one another in the 1860 census as German immigrants building new lives in the Texas Hill Country.",
+      "url": "https://schildfamily.com/history/stories/early-schilds-fredericksburg/",
+      "author": {
+        "@type": "Organization",
+        "name": "The Schild Family Archive",
+        "url": "https://schildfamily.com/",
+        "logo": "https://schildfamily.com/assets/shield.svg"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "The Schild Family Archive",
+        "url": "https://schildfamily.com/",
+        "logo": "https://schildfamily.com/assets/shield.svg"
+      },
+      "image": "https://schildfamily.com/assets/social/social-fredericksburg-story.jpg"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://schildfamily.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "History",
+          "item": "https://schildfamily.com/history/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Stories",
+          "item": "https://schildfamily.com/history/stories/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "The Schilds of Early Fredericksburg",
+          "item": "https://schildfamily.com/history/stories/early-schilds-fredericksburg/"
+        }
+      ]
+    }
+  ]
 }
 </script>
 <!-- /SCHEMA.ORG STRUCTURED DATA -->
 </head>
-<body>
+<body class="h-story-page">
 <a class="skip-link" href="#main">Skip to content</a>
 
 <header class="site-header">
@@ -89,17 +122,17 @@
     </button>
     <nav class="site-nav" id="site-nav" aria-label="Primary">
       <a href="/">Home</a>
-      <a href="/#the-name">The Schild Name</a>
+      <a href="/the-schild-name/">The Schild Name</a>
       <a href="/history/" aria-current="page">History</a>
       <a href="/#merchandise">Merchandise</a>
-      <a href="/#contribute">Contribute</a>
+      <a class="nav-contribute" href="/#contribute">Contribute</a>
     </nav>
   </div>
 </header>
 
 <section class="h-hero">
   <div class="h-hero-inner">
-    <p class="h-breadcrumb"><a href="/history/">History</a><span aria-hidden="true">/</span><a href="/history/stories/">Stories</a><span aria-hidden="true">/</span><span class="current">Early Fredericksburg</span></p>
+    <nav class="h-breadcrumb" aria-label="Breadcrumb"><a href="/history/">History</a><span aria-hidden="true">/</span><a href="/history/stories/">Stories</a><span aria-hidden="true">/</span><span class="current" aria-current="page">Early Fredericksburg</span></nav>
     <span class="eyebrow">1854&ndash;1870 &middot; Fredericksburg &amp; Grapetown, Texas</span>
     <h1>The Schilds of Early Fredericksburg</h1>
     <p>Two Schild families appear beside one another in the 1860 census as German immigrants building new lives in the Texas Hill Country.</p>
@@ -177,9 +210,28 @@
       <button type="button" class="h-source-trigger" data-sources="s-land-deed-1854,s-census-1860,s-postmaster,s-lena">4 Sources for this story</button>
     </div>
   </section>
+  <section class="section h-more-stories" aria-labelledby="more-stories">
+    <h2 id="more-stories">More stories</h2>
+    <div class="h-card-grid" data-related="more-stories" data-id="early-schilds-fredericksburg">
+      <a class="h-story-card h-story-fallback" href="/history/stories/alfred-schild/">Alfred Schild: A Life in Relativity</a>
+      <a class="h-story-card h-story-fallback" href="/history/stories/rolf-schild/">From the Kindertransport to the Iron Lung</a>
+      <a class="h-story-card h-story-fallback" href="/history/stories/schildsswisstime/">The Schilds Who Helped Build Swiss Time</a>
+    </div>
+    <a class="h-browse-link" href="/history/stories/">Back to Stories <span aria-hidden="true">&rarr;</span></a>
+  </section>
 </main>
 
 <footer class="site-footer">
+  <nav class="footer-nav" aria-label="Footer">
+    <a href="/history/">History</a>
+    <a href="/history/stories/">Stories</a>
+    <a href="/history/timeline/">Timeline</a>
+    <a href="/history/people/">People</a>
+    <a href="/history/places/">Places</a>
+    <a href="/history/archive/">Archive</a>
+    <a href="/#contribute">Contribute</a>
+    <a href="/#merchandise">Shop</a>
+  </nav>
   <img class="footer-mark" src="/assets/shield.svg" alt="" width="20" height="23">
   <p>The Schild Family Archive &middot; a free, ongoing family history project.</p>
 </footer>

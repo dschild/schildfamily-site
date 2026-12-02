@@ -45,15 +45,48 @@
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "Place",
-  "name": "Grenchen, Switzerland",
-  "description": "Grenchen, Switzerland, the watchmaking town where Urs Schild founded the business that became Eterna in 1856.",
-  "url": "https://schildfamily.com/history/places/grenchen-switzerland/",
-  "image": "https://schildfamily.com/assets/social/social-place-grenchen.jpg",
-  "containedInPlace": {
-    "@type": "AdministrativeArea",
-    "name": "Canton of Solothurn, Switzerland"
-  }
+  "@graph": [
+    {
+      "@type": "Place",
+      "name": "Grenchen, Switzerland",
+      "description": "Grenchen, Switzerland, the watchmaking town where Urs Schild founded the business that became Eterna in 1856.",
+      "url": "https://schildfamily.com/history/places/grenchen-switzerland/",
+      "image": "https://schildfamily.com/assets/social/social-place-grenchen.jpg",
+      "containedInPlace": {
+        "@type": "AdministrativeArea",
+        "name": "Canton of Solothurn, Switzerland"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://schildfamily.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "History",
+          "item": "https://schildfamily.com/history/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Places",
+          "item": "https://schildfamily.com/history/places/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "Grenchen, Switzerland",
+          "item": "https://schildfamily.com/history/places/grenchen-switzerland/"
+        }
+      ]
+    }
+  ]
 }
 </script>
 <!-- /SCHEMA.ORG STRUCTURED DATA -->
@@ -74,17 +107,17 @@
     </button>
     <nav class="site-nav" id="site-nav" aria-label="Primary">
       <a href="/">Home</a>
-      <a href="/#the-name">The Schild Name</a>
+      <a href="/the-schild-name/">The Schild Name</a>
       <a href="/history/" aria-current="page">History</a>
       <a href="/#merchandise">Merchandise</a>
-      <a href="/#contribute">Contribute</a>
+      <a class="nav-contribute" href="/#contribute">Contribute</a>
     </nav>
   </div>
 </header>
 
 <section class="h-hero">
   <div class="h-hero-inner">
-    <p class="h-breadcrumb"><a href="/history/">History</a><span aria-hidden="true">/</span><a href="/history/places/">Places</a><span aria-hidden="true">/</span><span class="current">Grenchen, Switzerland</span></p>
+    <nav class="h-breadcrumb" aria-label="Breadcrumb"><a href="/history/">History</a><span aria-hidden="true">/</span><a href="/history/places/">Places</a><span aria-hidden="true">/</span><span class="current" aria-current="page">Grenchen, Switzerland</span></nav>
     <span class="eyebrow">Canton of Solothurn, Switzerland</span>
     <h1>Grenchen, Switzerland</h1>
     <p>The town where Urs Schild founded a small watch movement business in 1856, a workshop that grew into Eterna and ETA.</p>
@@ -118,6 +151,16 @@
 </main>
 
 <footer class="site-footer">
+  <nav class="footer-nav" aria-label="Footer">
+    <a href="/history/">History</a>
+    <a href="/history/stories/">Stories</a>
+    <a href="/history/timeline/">Timeline</a>
+    <a href="/history/people/">People</a>
+    <a href="/history/places/">Places</a>
+    <a href="/history/archive/">Archive</a>
+    <a href="/#contribute">Contribute</a>
+    <a href="/#merchandise">Shop</a>
+  </nav>
   <img class="footer-mark" src="/assets/shield.svg" alt="" width="20" height="23">
   <p>The Schild Family Archive &middot; a free, ongoing family history project.</p>
 </footer>

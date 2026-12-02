@@ -45,15 +45,48 @@
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "Place",
-  "name": "Three Springs",
-  "description": "Three Springs, home to the original Schild family homestead on historic Narrow Road at Rowland Flat.",
-  "url": "https://schildfamily.com/history/places/three-springs-vineyard/",
-  "image": "https://schildfamily.com/assets/social/social-place-barossa-valley.jpg",
-  "containedInPlace": {
-    "@type": "AdministrativeArea",
-    "name": "Rowland Flat, Barossa Valley"
-  }
+  "@graph": [
+    {
+      "@type": "Place",
+      "name": "Three Springs",
+      "description": "Three Springs, home to the original Schild family homestead on historic Narrow Road at Rowland Flat.",
+      "url": "https://schildfamily.com/history/places/three-springs-vineyard/",
+      "image": "https://schildfamily.com/assets/social/social-place-barossa-valley.jpg",
+      "containedInPlace": {
+        "@type": "AdministrativeArea",
+        "name": "Rowland Flat, Barossa Valley"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://schildfamily.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "History",
+          "item": "https://schildfamily.com/history/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Places",
+          "item": "https://schildfamily.com/history/places/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "Three Springs",
+          "item": "https://schildfamily.com/history/places/three-springs-vineyard/"
+        }
+      ]
+    }
+  ]
 }
 </script>
 <!-- /SCHEMA.ORG STRUCTURED DATA -->
@@ -74,17 +107,17 @@
     </button>
     <nav class="site-nav" id="site-nav" aria-label="Primary">
       <a href="/">Home</a>
-      <a href="/#the-name">The Schild Name</a>
+      <a href="/the-schild-name/">The Schild Name</a>
       <a href="/history/" aria-current="page">History</a>
       <a href="/#merchandise">Merchandise</a>
-      <a href="/#contribute">Contribute</a>
+      <a class="nav-contribute" href="/#contribute">Contribute</a>
     </nav>
   </div>
 </header>
 
 <section class="h-hero">
   <div class="h-hero-inner">
-    <p class="h-breadcrumb"><a href="/history/">History</a><span aria-hidden="true">/</span><a href="/history/places/">Places</a><span aria-hidden="true">/</span><span class="current">Three Springs</span></p>
+    <nav class="h-breadcrumb" aria-label="Breadcrumb"><a href="/history/">History</a><span aria-hidden="true">/</span><a href="/history/places/">Places</a><span aria-hidden="true">/</span><span class="current" aria-current="page">Three Springs</span></nav>
     <span class="eyebrow">Rowland Flat, Barossa Valley</span>
     <h1>Three Springs</h1>
     <p>Home to the original Schild family homestead.</p>
@@ -111,6 +144,16 @@
 </main>
 
 <footer class="site-footer">
+  <nav class="footer-nav" aria-label="Footer">
+    <a href="/history/">History</a>
+    <a href="/history/stories/">Stories</a>
+    <a href="/history/timeline/">Timeline</a>
+    <a href="/history/people/">People</a>
+    <a href="/history/places/">Places</a>
+    <a href="/history/archive/">Archive</a>
+    <a href="/#contribute">Contribute</a>
+    <a href="/#merchandise">Shop</a>
+  </nav>
   <img class="footer-mark" src="/assets/shield.svg" alt="" width="20" height="23">
   <p>The Schild Family Archive &middot; a free, ongoing family history project.</p>
 </footer>

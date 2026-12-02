@@ -50,28 +50,61 @@
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "Article",
-  "headline": "The Schilds Who Helped Build Swiss Time",
-  "description": "A wider Schild surname story: how Urs Schild and his family helped found Eterna and ETA, two of the most important names in Swiss watchmaking history.",
-  "url": "https://schildfamily.com/history/stories/schildsswisstime/",
-  "author": {
-    "@type": "Organization",
-    "name": "The Schild Family Archive",
-    "url": "https://schildfamily.com/",
-    "logo": "https://schildfamily.com/assets/shield.svg"
-  },
-  "publisher": {
-    "@type": "Organization",
-    "name": "The Schild Family Archive",
-    "url": "https://schildfamily.com/",
-    "logo": "https://schildfamily.com/assets/shield.svg"
-  },
-  "image": "https://schildfamily.com/assets/social/social-schildsswisstime-story.jpg"
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "The Schilds Who Helped Build Swiss Time",
+      "description": "A wider Schild surname story: how Urs Schild and his family helped found Eterna and ETA, two of the most important names in Swiss watchmaking history.",
+      "url": "https://schildfamily.com/history/stories/schildsswisstime/",
+      "author": {
+        "@type": "Organization",
+        "name": "The Schild Family Archive",
+        "url": "https://schildfamily.com/",
+        "logo": "https://schildfamily.com/assets/shield.svg"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "The Schild Family Archive",
+        "url": "https://schildfamily.com/",
+        "logo": "https://schildfamily.com/assets/shield.svg"
+      },
+      "image": "https://schildfamily.com/assets/social/social-schildsswisstime-story.jpg"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://schildfamily.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "History",
+          "item": "https://schildfamily.com/history/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Stories",
+          "item": "https://schildfamily.com/history/stories/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "The Schilds Who Helped Build Swiss Time",
+          "item": "https://schildfamily.com/history/stories/schildsswisstime/"
+        }
+      ]
+    }
+  ]
 }
 </script>
 <!-- /SCHEMA.ORG STRUCTURED DATA -->
 </head>
-<body>
+<body class="h-story-page">
 <a class="skip-link" href="#main">Skip to content</a>
 
 <header class="site-header">
@@ -87,17 +120,17 @@
     </button>
     <nav class="site-nav" id="site-nav" aria-label="Primary">
       <a href="/">Home</a>
-      <a href="/#the-name">The Schild Name</a>
+      <a href="/the-schild-name/">The Schild Name</a>
       <a href="/history/" aria-current="page">History</a>
       <a href="/#merchandise">Merchandise</a>
-      <a href="/#contribute">Contribute</a>
+      <a class="nav-contribute" href="/#contribute">Contribute</a>
     </nav>
   </div>
 </header>
 
 <section class="h-hero">
   <div class="h-hero-inner">
-    <p class="h-breadcrumb"><a href="/history/">History</a><span aria-hidden="true">/</span><a href="/history/stories/">Stories</a><span aria-hidden="true">/</span><span class="current">The Schilds Who Helped Build Swiss Time</span></p>
+    <nav class="h-breadcrumb" aria-label="Breadcrumb"><a href="/history/">History</a><span aria-hidden="true">/</span><a href="/history/stories/">Stories</a><span aria-hidden="true">/</span><span class="current" aria-current="page">The Schilds Who Helped Build Swiss Time</span></nav>
     <span class="eyebrow">1856&ndash;1932 &middot; Grenchen, Switzerland</span>
     <h1>The Schilds Who Helped Build Swiss Time</h1>
     <p>From a small workshop in Grenchen, the Schild name became part of one of the most important stories in Swiss watchmaking: Eterna and ETA.</p>
@@ -335,9 +368,28 @@
       <button type="button" class="h-source-trigger" data-sources="s-wikipedia-eterna,s-wikipedia-eta,s-grailwatch-eterna,s-grailwatch-schild,s-grailwatch-grenchen,s-img-grenchen-1870s,s-img-eterna-pocketwatch,s-img-eta-factory,s-img-eta-movement,s-video-schild1896">10 Sources for this story</button>
     </div>
   </section>
+  <section class="section h-more-stories" aria-labelledby="more-stories">
+    <h2 id="more-stories">More stories</h2>
+    <div class="h-card-grid" data-related="more-stories" data-id="schildsswisstime">
+      <a class="h-story-card h-story-fallback" href="/history/stories/alfred-schild/">Alfred Schild: A Life in Relativity</a>
+      <a class="h-story-card h-story-fallback" href="/history/stories/rolf-schild/">From the Kindertransport to the Iron Lung</a>
+      <a class="h-story-card h-story-fallback" href="/history/stories/early-schilds-fredericksburg/">The Schilds of Early Fredericksburg</a>
+    </div>
+    <a class="h-browse-link" href="/history/stories/">Back to Stories <span aria-hidden="true">&rarr;</span></a>
+  </section>
 </main>
 
 <footer class="site-footer">
+  <nav class="footer-nav" aria-label="Footer">
+    <a href="/history/">History</a>
+    <a href="/history/stories/">Stories</a>
+    <a href="/history/timeline/">Timeline</a>
+    <a href="/history/people/">People</a>
+    <a href="/history/places/">Places</a>
+    <a href="/history/archive/">Archive</a>
+    <a href="/#contribute">Contribute</a>
+    <a href="/#merchandise">Shop</a>
+  </nav>
   <img class="footer-mark" src="/assets/shield.svg" alt="" width="20" height="23">
   <p>The Schild Family Archive &middot; a free, ongoing family history project.</p>
 </footer>
