@@ -4,11 +4,10 @@ A free, static family history website for the Schild family.
 
 Plain HTML/CSS, no build step, no frameworks. Hosted for free on GitHub Pages.
 
-Currently a single Home page: an about section, the shield motif disclaimer, and a
-general history of the Schild surname's meaning and distribution. The family tree,
-timeline, and stories & photos pages were removed until there's real family data to put
-in them — they'll come back (as `family-tree.html`, `timeline.html`, `stories.html`) once
-that content exists. See the project notes for the pattern used previously.
+The homepage introduces the archive and features selected stories. The surname
+research lives at /the-schild-name/; /#the-name remains a stable link to its
+homepage introduction. The /history/ pages contain stories, profiles,
+places, a timeline, and a research archive.
 
 ## Structure
 
@@ -24,4 +23,20 @@ The shield design (azure field, red horizontal band, three small silver escutche
 
 ## Editing
 
-Open any `.html` file in a text editor and fill in the bracketed placeholders (e.g. `[Ancestor Name]`) with real names, dates, and stories. No build tools are required — just edit and save.
+Edit the HTML and shared history data in a local checkout. For root-relative
+links, run `python3 -m http.server 8765` from the repository root and open
+`http://localhost:8765/`. For social metadata or structured-data updates run:
+
+```sh
+python3 scripts/inject_social_meta.py
+python3 scripts/inject_schema_org.py
+```
+
+The schema script uses Node to read the shared history data. Both metadata
+scripts can be rerun from any working directory. Do not add portraits until the
+archive has verified the rights to use them.
+
+To take down Christmas decorations, remove the `seasonal-christmas.css`
+link and the `hero--christmas` class from the homepage and remove the lights,
+banner, motion input and label, and snow element immediately before
+`.hero-inner`. Keep the permanent crest, headline, archive links, and story cards.

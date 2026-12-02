@@ -8,9 +8,17 @@
   var toggle = document.querySelector(".nav-toggle");
   var nav = document.querySelector(".site-nav");
   if (toggle && nav) {
+    document.documentElement.classList.add("js-nav");
     toggle.addEventListener("click", function () {
       var open = nav.classList.toggle("open");
       toggle.setAttribute("aria-expanded", open ? "true" : "false");
+    });
+    document.addEventListener("keydown", function (e) {
+      if (e.key === "Escape" && nav.classList.contains("open")) {
+        nav.classList.remove("open");
+        toggle.setAttribute("aria-expanded", "false");
+        toggle.focus();
+      }
     });
     nav.querySelectorAll("a").forEach(function (a) {
       a.addEventListener("click", function () {
@@ -49,7 +57,8 @@
   // Contact form (Web3Forms, spam-filtered on the Web3Forms side)
   var form = document.getElementById("contact-form");
   var status = document.getElementById("contact-status");
-  if (form && status) {
+  var confirmation = document.getElementById("contact-success");
+  if (form && status && confirmation && window.fetch && window.FormData) {
     form.addEventListener("submit", function (e) {
       e.preventDefault();
 
@@ -61,21 +70,26 @@
       var submitBtn = form.querySelector(".btn-submit");
       var data = new FormData(form);
 
+      confirmation.hidden = true;
       status.textContent = "Sending…";
       status.className = "form-status";
       if (submitBtn) submitBtn.disabled = true;
 
-      fetch("https://api.web3forms.com/submit", {
+      fetch(form.action, {
         method: "POST",
         headers: { Accept: "application/json" },
         body: data,
       })
-        .then(function (res) { return res.json(); })
+        .then(function (res) {
+          if (!res.ok) throw new Error("Submission failed");
+          return res.json();
+        })
         .then(function (json) {
           if (json.success) {
-            status.textContent = "Thanks, your message has been sent.";
-            status.className = "form-status success";
+            status.textContent = "";
             form.reset();
+            confirmation.hidden = false;
+            confirmation.focus();
           } else {
             status.textContent =
               json.message || "Something went wrong. Please try again.";

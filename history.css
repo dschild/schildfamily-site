@@ -865,3 +865,134 @@ body.h-lock { overflow: hidden; }
 .h-route-legend li { display: flex; align-items: center; gap: 0.6rem; }
 .h-route-legend .h-route-dot { width: 9px; height: 9px; border-radius: 50%; background: var(--burgundy); flex-shrink: 0; }
 .h-route-legend a { display: inline-flex; align-items: center; min-height: 44px; }
+
+/* Archive usability refresh */
+.h-breadcrumb { align-items: center; column-gap: 0.55rem; row-gap: 0; }
+.h-breadcrumb .current { min-width: 0; overflow-wrap: anywhere; }
+
+.h-story-type-cover {
+  height: 100%;
+  display: grid;
+  grid-template-rows: 1fr auto auto;
+  align-content: end;
+  gap: 0.4rem;
+  padding: clamp(0.9rem, 4vw, 1.55rem);
+  color: #393027;
+  background: linear-gradient(135deg, #ede0c3, #e1c690);
+  box-shadow: inset 4px 0 #88582d, inset 0 -1px rgba(69, 40, 18, 0.18);
+}
+.h-story-type-cover--rolf {
+  background: linear-gradient(135deg, #e9ded5, #d6b1a5);
+  box-shadow: inset 4px 0 #763830, inset 0 -1px rgba(69, 40, 18, 0.18);
+}
+.h-story-type-label, .h-story-type-topic {
+  font-size: 0.71rem;
+  font-weight: 650;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+.h-story-type-label { align-self: start; }
+.h-story-type-name { font: 600 clamp(1.35rem, 4vw, 2rem)/1.08 var(--serif); }
+.h-story-fallback { display: grid; align-items: center; min-height: 76px; padding: 1rem; color: var(--ink); }
+.h-more-stories { border-top: 1px solid var(--paper-line); }
+.h-browse-link { display: inline-flex; align-items: center; gap: 0.5em; min-height: 44px; margin-top: 1rem; font-weight: 650; }
+
+.h-story-page { --story-reading-width: 46rem; }
+.h-story-page main > .section > .h-story-section {
+  max-width: var(--story-reading-width);
+  margin-inline: auto;
+}
+.h-story-page .section-dark .h-story-section-inner {
+  max-width: calc(var(--story-reading-width) + 4rem);
+  padding-inline: 1.25rem;
+}
+@media (min-width: 760px) {
+  .h-story-page .section-dark .h-story-section-inner { padding-inline: 2rem; }
+}
+.h-story-page :is(.h-story-section, .h-story-section-inner) > h2 {
+  font-size: clamp(1.4rem, 3vw, 1.75rem);
+  text-align: left;
+}
+.h-story-page [data-related="people-for-story"] .h-entity-card { width: 288px; }
+.h-story-page .h-archive-card-pending {
+  padding: 0.85rem 1rem;
+  border-style: dashed;
+  grid-template-columns: minmax(0, 1fr);
+  background: var(--paper);
+}
+.h-archive-card-pending .h-archive-thumb { display: none; }
+.h-archive-card-pending .h-archive-title { font-size: 1rem; }
+.h-archive-card-pending .btn-ghost { border: 0; padding-inline: 0; text-decoration: underline; text-underline-offset: 0.2em; }
+
+.h-vtimeline { max-width: none; }
+.h-vtimeline-desc { max-width: 75ch; }
+.h-vtimeline-item, .h-archive-card { scroll-margin-top: 6rem; }
+.h-archive-list { grid-template-columns: minmax(0, 1fr); margin-top: 1.4rem; }
+.h-archive-list [hidden], .h-vtimeline [hidden], .h-decade-jumps [hidden],
+.h-catalog-controls[hidden] { display: none; }
+.h-catalog-controls {
+  border: 1px solid var(--paper-line);
+  background: var(--paper-raised);
+  border-radius: 4px;
+  padding: 1rem;
+}
+.h-catalog-fields {
+  display: grid;
+  align-items: end;
+  gap: 0.65rem;
+}
+.h-catalog-fields label { display: grid; gap: 0.25rem; color: var(--ink); font-size: 0.88rem; font-weight: 650; }
+.h-catalog-fields :is(input, select) {
+  background: var(--paper-raised);
+  color: var(--ink);
+  border: 1px solid #807365;
+  border-radius: 4px;
+  padding: 0.55rem 0.65rem;
+  min-height: 44px;
+  width: 100%;
+  min-width: 0;
+  font: inherit;
+  font-weight: 400;
+}
+.h-catalog-fields button { justify-content: center; min-height: 44px; }
+.h-decade-jumps { display: flex; flex-wrap: wrap; gap: 0.35rem; margin-top: 0.8rem; }
+.h-decade-jumps a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 44px;
+  min-height: 44px;
+  padding: 0.15rem 0.5rem;
+  color: var(--burgundy);
+  background: var(--paper);
+  border: 1px solid var(--paper-line);
+  border-radius: 4px;
+  font-size: 0.86rem;
+  text-decoration: none;
+}
+.h-decade-jumps a[aria-current="true"], .h-decade-jumps a:hover {
+  border-color: var(--burgundy);
+  text-decoration: underline;
+}
+.h-catalog-count { margin: 0.8rem 0 0; color: var(--ink-soft); font-size: 0.88rem; }
+.h-catalog-top { margin: 1.25rem 0 0; }
+@media (min-width: 700px) {
+  .h-catalog-fields { grid-template-columns: minmax(8rem, 1fr) minmax(12rem, 2fr) auto; }
+}
+@media (max-width: 760px), (pointer: coarse) {
+  :is(.h-vtimeline-meta, .h-archive-meta, .h-source-item, .h-route-legend, .h-profile-meta) a,
+  .h-source-trigger,
+  .h-archive-card .btn-ghost {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    min-width: 44px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) { .h-story-card { transition: none; } }
+
+/* Keep a standalone lineage note on the same reading grid as the story. */
+.h-story-page main > .section > .h-lineage-flag { display: flex; }
+.h-story-page main > .section:has(> .h-lineage-flag:only-child) { padding-bottom: 1rem; }
+.h-story-page main > .section:has(> .h-lineage-flag:only-child) + .section { padding-top: 1.5rem; }

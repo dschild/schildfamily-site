@@ -85,22 +85,25 @@
     radial-gradient(circle at 96px 14px, #fff5ed 1px, transparent 1.85px),
     radial-gradient(circle at 134px 86px, #f9e8c9 1.4px, transparent 2.2px),
     radial-gradient(circle at 186px 140px, #fff9eb .8px, transparent 1.6px);
-  opacity: .22;
-  animation: christmas-fall 19s linear 3;
+  opacity: .29;
+  animation: christmas-fall 19s linear infinite;
 }
 .christmas-snow::after {
   background-position: 93px 47px;
-  opacity: .13;
+  opacity: .17;
   animation-duration: 27s;
   animation-delay: -6s;
 }
 @keyframes christmas-fall {
-  from { transform: translate3d(-8px, 0, 0); }
-  to { transform: translate3d(8px, 160px, 0); }
+  from { transform: translate3d(0, 0, 0); }
+  to { transform: translate3d(0, 160px, 0); }
 }
 .christmas-motion-label {
-  display: table;
-  margin: 0 auto clamp(1.3rem, 3vw, 2.2rem);
+  display: flex;
+  width: fit-content;
+  min-height: 44px;
+  align-items: center;
+  margin: 0 auto clamp(.65rem, 1.4vw, 1.1rem);
   padding: .23rem .6rem;
   border: 1px solid #c7aa765e;
   border-radius: .25rem;
@@ -120,4 +123,23 @@
   .christmas-snow::before, .christmas-snow::after { animation: none; }
   .christmas-motion, .christmas-motion-label { display: none; }
   .christmas-banner { margin-bottom: clamp(1.8rem, 4vw, 2.8rem); }
+}
+
+
+/* A compact greeting leaves the archive title and its main link in view. */
+@media (min-width: 860px) {
+  .home-page .hero--christmas { padding-top: 2.95rem; padding-bottom: 1.7rem; }
+  .hero--christmas .hero-crest img { width: 266px; }
+  .christmas-banner { padding-block: .6rem; }
+  .christmas-banner__greeting { font-size: clamp(1.8rem, 3.4vw, 2.15rem); }
+}
+@media (max-width: 600px) {
+  .home-page .hero--christmas { padding-top: 2.15rem; }
+  .christmas-lights svg { height: 2.35rem; }
+  .christmas-banner { margin-bottom: .25rem; padding: .55rem .4rem; gap: .35rem; }
+  .christmas-banner p { display: flex; flex-wrap: wrap; justify-content: center; align-items: baseline; gap: .12rem .38rem; }
+  .christmas-banner__greeting { font-size: clamp(1rem, 4.2vw, 1.28rem); }
+  .christmas-banner__byline { font-size: clamp(.74rem, 3.4vw, .91rem); margin: 0; }
+  .christmas-note__sprig { width: 1rem; }
+  .christmas-motion-label { margin-bottom: .45rem; }
 }

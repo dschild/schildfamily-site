@@ -14,7 +14,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>The Schild Family Archive</title>
-<meta name="description" content="A home for the Schild family's history, starting with the name itself.">
+<meta name="description" content="Explore sourced Schild family stories, people, places, and historical records. Learn where the Schild surname comes from and share a photograph or family memory.">
 <link rel="icon" href="assets/shield.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -29,7 +29,7 @@
 <meta property="og:site_name" content="The Schild Family Archive">
 <meta property="og:url" content="https://schildfamily.com/">
 <meta property="og:title" content="The Schild Family Archive">
-<meta property="og:description" content="A home for the Schild family's history, starting with the name itself.">
+<meta property="og:description" content="Explore sourced Schild family stories, people, places, and historical records. Learn where the Schild surname comes from and share a photograph or family memory.">
 <meta property="og:image" content="https://schildfamily.com/assets/social/social-default-schild-archive.jpg">
 <meta property="og:image:secure_url" content="https://schildfamily.com/assets/social/social-default-schild-archive.jpg">
 <meta property="og:image:width" content="1200">
@@ -38,7 +38,7 @@
 
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="The Schild Family Archive">
-<meta name="twitter:description" content="A home for the Schild family's history, starting with the name itself.">
+<meta name="twitter:description" content="Explore sourced Schild family stories, people, places, and historical records. Learn where the Schild surname comes from and share a photograph or family memory.">
 <meta name="twitter:image" content="https://schildfamily.com/assets/social/social-default-schild-archive.jpg">
 <meta name="twitter:image:alt" content="The House of Schild crest, the Schild Family Archive's identity mark, beside the archive's name.">
 <!-- /SOCIAL META -->
@@ -51,7 +51,7 @@
       "@type": "WebSite",
       "name": "The Schild Family Archive",
       "url": "https://schildfamily.com/",
-      "description": "A home for the Schild family's history, starting with the name itself."
+      "description": "Explore sourced Schild family stories, people, places, and historical records. Learn where the Schild surname comes from and share a photograph or family memory."
     },
     {
       "@type": "Organization",
@@ -64,13 +64,13 @@
 </script>
 <!-- /SCHEMA.ORG STRUCTURED DATA -->
 </head>
-<body>
+<body class="home-page">
 <a class="skip-link" href="#main">Skip to content</a>
 
 <header class="site-header">
   <div class="header-inner">
-    <a class="brand" href="index.html">
-      <img class="brand-mark" src="assets/shield.svg" alt="" width="28" height="32">
+    <a class="brand" href="/">
+      <img class="brand-mark" src="/assets/shield.svg" alt="" width="28" height="32">
       <span class="brand-word">Schild Family Archive</span>
     </a>
 
@@ -81,15 +81,16 @@
     </button>
 
     <nav class="site-nav" id="site-nav" aria-label="Primary">
-      <a href="#main" aria-current="page">Home</a>
-      <a href="#the-name">The Schild Name</a>
-      <a href="history/">History</a>
-      <a href="#merchandise">Merchandise</a>
-      <a href="#contribute">Contribute</a>
+      <a href="/" aria-current="page">Home</a>
+      <a href="/the-schild-name/">The Schild Name</a>
+      <a href="/history/">History</a>
+      <a href="/#merchandise">Merchandise</a>
+      <a class="nav-contribute" href="/#contribute">Contribute</a>
     </nav>
   </div>
 </header>
 
+<main id="main">
 <section class="hero hero--christmas">
   <div class="christmas-lights" aria-hidden="true">
     <svg viewBox="0 0 1000 67" preserveAspectRatio="none" focusable="false">
@@ -142,21 +143,61 @@
   <div class="christmas-snow" aria-hidden="true"></div>
   <div class="hero-inner">
     <figure class="hero-crest">
-      <img src="assets/crest-house-of-schild.jpg" alt="Decorative &ldquo;House of Schild&rdquo; crest artwork: a wolf and a lion flanking a black-and-silver shield, a raven above a knight&rsquo;s helm, and a banner reading Faith, Family, Freedom" width="420" height="630">
+      <img src="/assets/crest-house-of-schild.webp" srcset="/assets/crest-house-of-schild-240.webp 240w, /assets/crest-house-of-schild-360.webp 360w, /assets/crest-house-of-schild.webp 600w" sizes="(max-width: 600px) 120px, (max-width: 859px) 170px, 300px" fetchpriority="high" decoding="async" alt="Decorative &ldquo;House of Schild&rdquo; crest artwork: a wolf and a lion flanking a black-and-silver shield, a raven above a knight&rsquo;s helm, and a banner reading Faith, Family, Freedom" width="600" height="900">
       <figcaption>Original artwork, made for this archive &middot; not a documented grant of arms</figcaption>
     </figure>
 
     <div class="hero-text">
-      <p class="eyebrow">Est. this archive &middot; ongoing</p>
+      <p class="eyebrow">A family history project &middot; since 2026</p>
       <h1>The Schild Family<br>Archive</h1>
       <p class="hero-sub">Schild is German for &ldquo;shield.&rdquo; A gathering place for the names, dates, stories, and photographs that make up our shared history &mdash; kept for the generations who come after us.</p>
+      <div class="hero-actions">
+        <a class="archive-button archive-button--gold" href="/history/stories/">Explore the stories &rarr;</a>
+        <a class="archive-button archive-button--quiet" href="/the-schild-name/">Read about the Schild name</a>
+      </div>
     </div>
   </div>
 </section>
 
-<main id="main">
+  <section class="section home-featured" aria-labelledby="featured-stories">
+    <p class="section-eyebrow">From the archive</p>
+    <h2 id="featured-stories">Featured Stories</h2>
+    <div class="home-story-grid">
+      <a class="h-story-card home-story-card home-story-card--physics" href="/history/stories/alfred-schild/">
+        <span class="home-story-plate" aria-hidden="true"><span>AS</span></span>
+        <span class="h-story-card-body">
+          <span class="h-story-card-eyebrow">1921–1977</span>
+          <span class="h-story-card-title">Alfred Schild</span>
+          <span class="h-story-card-meta">Istanbul · Toronto · Austin</span>
+          <span class="h-story-card-teaser">From wartime internment to pioneering work in relativity.</span>
+        </span>
+      </a>
+      <a class="h-story-card home-story-card home-story-card--enterprise" href="/history/stories/rolf-schild/">
+        <span class="home-story-plate" aria-hidden="true"><span>RS</span></span>
+        <span class="h-story-card-body">
+          <span class="h-story-card-eyebrow">1924–2003</span>
+          <span class="h-story-card-title">Rolf Schild</span>
+          <span class="h-story-card-meta">Germany · England</span>
+          <span class="h-story-card-teaser">A refugee who built a new life and helped transform medical equipment.</span>
+        </span>
+      </a>
+      <a class="h-story-card home-story-card home-story-card--community" href="/history/stories/erwin-schild/">
+        <span class="home-story-plate" aria-hidden="true"><span>ES</span></span>
+        <span class="h-story-card-body">
+          <span class="h-story-card-eyebrow">1920–2024</span>
+          <span class="h-story-card-title">Erwin Schild</span>
+          <span class="h-story-card-meta">Cologne · Toronto</span>
+          <span class="h-story-card-teaser">From persecution in Germany to decades of service as a Canadian rabbi.</span>
+        </span>
+      </a>
+    </div>
+    <div class="home-section-links">
+      <a href="/history/stories/">Browse all stories &rarr;</a>
+      <a href="/history/">Explore people, places, and records &rarr;</a>
+    </div>
+  </section>
 
-  <section class="section entrance reveal">
+  <section class="section entrance">
     <div class="entrance-grid">
       <div class="entrance-copy">
         <h2 class="section-eyebrow">Welcome</h2>
@@ -164,7 +205,7 @@
         <p>If you&rsquo;re a family member with names, dates, photos, documents, or memories to share, we&rsquo;d love to include them here.</p>
       </div>
       <nav class="entrance-paths" aria-label="Explore the archive">
-        <a class="path-link" href="#the-name">
+        <a class="path-link" href="/the-schild-name/">
           <span class="path-label">Read</span>
           <span class="path-title">The Schild Name</span>
           <span class="path-desc">Where the name comes from, its earliest records, and who else has carried it</span>
@@ -178,156 +219,11 @@
     </div>
   </section>
 
-  <section class="section reveal" style="padding-top:0;">
-    <a class="history-entry" href="history/">
-      <span class="history-entry-visual" aria-hidden="true" id="home-history-visual"></span>
-      <span class="history-entry-body">
-        <p class="section-eyebrow" style="margin-bottom:0.4rem;">Explore Our History</p>
-        <h3>Stories, People, Places &amp; Records</h3>
-        <p>Stories, places, photographs, and records from generations of the Schild family &mdash; explored one document at a time.</p>
-        <span class="btn-primary">Explore the Family History &rarr;</span>
-      </span>
-    </a>
-  </section>
-
-  <section class="section name-zone reveal" id="the-name">
-    <p class="section-eyebrow">Background &amp; Research</p>
-    <h2>The Schild Name</h2>
-    <p class="lede">Before we can trace this specific family&rsquo;s line, it helps to know where the name itself comes from, its earliest records, and who else has carried it.</p>
-
-    <div class="notice">
-      <p><strong>This section is general surname history, not confirmed family lineage.</strong> Everything below describes the Schild <em>surname</em> broadly &mdash; its meaning, early records, and famous bearers &mdash; drawn from public genealogical, historical, and biographical sources. None of the people or records here are confirmed to be part of this specific family&rsquo;s line; treat it as background and research starting points, the same way the crest above is a decorative motif rather than a documented coat of arms.</p>
-    </div>
-
-    <article class="name-article">
-      <h3>What &ldquo;Schild&rdquo; Means</h3>
-      <p><strong>Schild</strong> is German (and Swiss German / Dutch) for &ldquo;shield,&rdquo; from Middle High German <em>schilt</em>. As a surname it most likely arose one of two ways: as an occupational name for someone who made or painted shields, or, more commonly, from the old European custom of identifying a house by a carved or painted sign rather than a street number. A family living at &ldquo;the house with the shield&rdquo; sign would come to be known by it over generations. Among Ashkenazi Jewish families in German-speaking lands, who were required to adopt fixed surnames in the late 1700s&ndash;1800s, Schild was one of many sign- and object-based names adopted at that time. Related surnames include <em>Schilder</em> (shield maker/painter), <em>Schildt</em>, <em>Schildknecht</em>, and the English <em>Shield</em>.</p>
-    </article>
-
-    <div class="timeline-wrap">
-      <h3>Surname Through Time</h3>
-      <p class="timeline-intro">A short chronology built only from verified, publicly documented references to the surname &mdash; not this family&rsquo;s own record.</p>
-      <ol class="timeline">
-        <li class="timeline-item">
-          <span class="timeline-year">1294</span>
-          <span class="timeline-body"><strong>Johannes dem Schilt</strong> is recorded as a <em>Burger</em> (citizen) of Hannover, Germany &mdash; the earliest documented instance of the surname in general genealogical references, nearly 730 years ago.</span>
-        </li>
-        <li class="timeline-item">
-          <span class="timeline-year">1482</span>
-          <span class="timeline-body">A later record shows a <strong>Casper Schilde</strong> in Wiederitzsch, Germany. Spelling was not standardized in this era, so early records appear under many forms &mdash; <em>Schilt, Schilde, Schildt, Schild</em> &mdash; often for the same family, as clerks wrote names phonetically.</span>
-        </li>
-        <li class="timeline-item">
-          <span class="timeline-year">c. 1600</span>
-          <span class="timeline-body">Swiss records around <strong>Neuch&acirc;tel</strong> begin, part of the name&rsquo;s long presence in Switzerland alongside Germany.</span>
-        </li>
-        <li class="timeline-item">
-          <span class="timeline-year">Late 1700s&ndash;1800s</span>
-          <span class="timeline-body">Ashkenazi Jewish families in German-speaking lands are required to adopt fixed surnames; <strong>Schild</strong> is one of many sign- and object-based names adopted at this time.</span>
-        </li>
-        <li class="timeline-item">
-          <span class="timeline-year">1800s&ndash;early 1900s</span>
-          <span class="timeline-body">A wave of German-speaking emigration carries the name to the United States and elsewhere, alongside continued growth in Germany, Switzerland, Austria, and the Netherlands.</span>
-        </li>
-        <li class="timeline-item">
-          <span class="timeline-year">Today</span>
-          <span class="timeline-body">Roughly <strong>14,000&ndash;22,000</strong> people carry the Schild surname worldwide (estimates vary by source); about 8 in 10 still live in Europe, concentrated in Germany &mdash; especially North Rhine-Westphalia, Hesse, and Lower Saxony.</span>
-        </li>
-      </ol>
-      <p class="timeline-note">A confirmed line back to any of these early records would take real archival research &mdash; parish registers, city citizenship rolls, emigration records &mdash; rather than public surname databases.</p>
-    </div>
-
-    <figure class="map-figure">
-      <h3>Where the Name Is Found Today</h3>
-      <div class="map-frame">
-        <img class="origins-map" src="assets/origins-map.svg" alt="Real map of North America and Central Europe marking Schild surname concentration highest in Germany, followed by Switzerland, Austria, and the Netherlands, with an arrow noting emigrant communities in North America" width="640" height="375">
-      </div>
-      <figcaption class="map-figcaption">Not to scale &mdash; illustrates relative surname concentration only.</figcaption>
-      <p class="h-place-map-credit" style="max-width:640px; margin-left:auto; margin-right:auto;">Base maps: Canuckguy et al., public domain; Vardion, Simon &amp; NielsF, CC BY-SA 3.0 (Wikimedia Commons); markers and labels added.</p>
-    </figure>
-
-    <div class="notable-wrap">
-      <h3>Notable Schilds Through History</h3>
-      <p>People named Schild have shown up in a range of fields. None are known to be relatives of this family; they&rsquo;re listed here simply because they share the name. Photos are only shown where a freely-licensed one exists (public domain or Creative Commons on Wikimedia Commons); credits are noted below each photo.</p>
-
-      <ol class="person-index">
-        <li class="person-entry">
-          <div class="person-thumb placeholder" aria-hidden="true"><span>AS</span></div>
-          <div class="person-text">
-            <h4><a href="/history/stories/alfred-schild/">Alfred Schild</a> <span class="person-dates">1921&ndash;1977</span></h4>
-            <p>Austrian-American physicist at the University of Texas; co-developed the Kerr&ndash;Schild form of the metric with Roy Kerr and introduced &ldquo;Schild&rsquo;s ladder,&rdquo; a construction in differential geometry still used today (and the namesake of a Greg Egan science-fiction novel).</p>
-          </div>
-        </li>
-
-        <li class="person-entry">
-          <div class="person-thumb placeholder" aria-hidden="true"><span>ES</span></div>
-          <div class="person-text">
-            <h4><a href="https://en.wikipedia.org/wiki/Erwin_Schild" target="_blank" rel="noopener">Erwin Schild</a> <span class="person-dates">1920&ndash;2024</span></h4>
-            <p>German-born Canadian Conservative rabbi and author, among the last Kindertransport survivors to lead a congregation.</p>
-          </div>
-        </li>
-
-        <li class="person-entry">
-          <div class="person-thumb placeholder" aria-hidden="true"><span>RS</span></div>
-          <div class="person-text">
-            <h4><a href="/history/stories/rolf-schild/">Rolf Schild</a> <span class="person-dates">1924&ndash;2003</span> <span class="person-honorific">OBE</span></h4>
-            <p>German-born British businessman, a Jewish refugee from Nazi Germany who founded Huntleigh Technology, a medical equipment company based in Luton, England.</p>
-          </div>
-        </li>
-
-        <li class="person-entry">
-          <div class="person-thumb placeholder" aria-hidden="true"><span>RS</span></div>
-          <div class="person-text">
-            <h4><a href="https://en.wikipedia.org/wiki/Romuald_Schild" target="_blank" rel="noopener">Romuald Schild</a> <span class="person-dates">1936&ndash;2021</span></h4>
-            <p>Polish archaeologist and professor at the Institute of Archaeology and Ethnology, Polish Academy of Sciences, known for prehistoric Sahara and Nubian research.</p>
-          </div>
-        </li>
-
-        <li class="person-entry">
-          <div class="person-thumb placeholder" aria-hidden="true"><span>TS</span></div>
-          <div class="person-text">
-            <h4><a href="https://en.wikipedia.org/wiki/Thekla_Schild" target="_blank" rel="noopener">Thekla Schild</a> <span class="person-dates">1890&ndash;1991</span></h4>
-            <p>German architect; in 1913 became the second woman in Germany to earn a degree in architecture. (Wikipedia has a photo of her, but it&rsquo;s used there under fair-use terms that don&rsquo;t allow reuse elsewhere, so it isn&rsquo;t shown here.)</p>
-          </div>
-        </li>
-
-        <li class="person-entry">
-          <img class="person-thumb" src="assets/notable-marlies-schild.jpg" alt="Marlies Schild (Raich)" width="88" height="88">
-          <div class="person-text">
-            <h4><a href="https://en.wikipedia.org/wiki/Marlies_Schild" target="_blank" rel="noopener">Marlies Schild</a> <span class="person-dates">b. 1981</span></h4>
-            <p>Austrian World Cup alpine ski racer (slalom &amp; giant slalom specialist); four Olympic medals and five World Cup season titles. Now competes under her married name, Marlies Raich.</p>
-            <p class="photo-credit">Photo: Special Olympics 2017, via Wikimedia Commons (CC0 / public domain).</p>
-          </div>
-        </li>
-
-        <li class="person-entry">
-          <img class="person-thumb" src="assets/notable-bernadette-schild.jpg" alt="Bernadette Schild" width="88" height="88">
-          <div class="person-text">
-            <h4><a href="https://en.wikipedia.org/wiki/Bernadette_Schild" target="_blank" rel="noopener">Bernadette Schild</a> <span class="person-dates">b. 1990</span></h4>
-            <p>Austrian World Cup alpine ski racer.</p>
-            <p class="photo-credit">Photo: Christian Jansky, via Wikimedia Commons (CC BY-SA 3.0).</p>
-          </div>
-        </li>
-
-        <li class="person-entry">
-          <img class="person-thumb" src="assets/notable-martina-schild.jpg" alt="Martina Schild" width="88" height="88">
-          <div class="person-text">
-            <h4><a href="https://en.wikipedia.org/wiki/Martina_Schild" target="_blank" rel="noopener">Martina Schild</a> <span class="person-dates">b. 1981</span></h4>
-            <p>Swiss World Cup alpine ski racer, competing in downhill and super-G.</p>
-            <p class="photo-credit">Photo: GraceKelly, via Wikimedia Commons (CC BY-SA 3.0).</p>
-          </div>
-        </li>
-
-        <li class="person-entry">
-          <div class="person-thumb placeholder" aria-hidden="true"><span>JS</span></div>
-          <div class="person-text">
-            <h4><a href="https://en.wikipedia.org/wiki/Jerry_Schild" target="_blank" rel="noopener">Jerry Schild</a> <span class="person-dates">1954&ndash;2012</span></h4>
-            <p>American NASCAR Cup Series driver from Houston, Texas.</p>
-          </div>
-        </li>
-      </ol>
-    </div>
-
-    <p class="source-note">Sources: <a href="https://en.geneanet.org/surnames/SCHILD" target="_blank" rel="noopener">Geneanet</a> &middot; <a href="https://forebears.io/surnames/schild" target="_blank" rel="noopener">Forebears</a> &middot; <a href="https://surnamedb.com/Surname/Schild" target="_blank" rel="noopener">SurnameDB</a> &middot; <a href="https://en.wikipedia.org/wiki/Schild" target="_blank" rel="noopener">Wikipedia: Schild</a> &middot; <a href="https://en.wikipedia.org/wiki/Alfred_Schild" target="_blank" rel="noopener">Wikipedia: Alfred Schild (cross-reference)</a></p>
+  <section class="section name-zone name-teaser" id="the-name" aria-labelledby="name-teaser-title">
+    <p class="section-eyebrow">Background &amp; research</p>
+    <h2 id="name-teaser-title">The Schild Name</h2>
+    <p class="lede">Schild means &ldquo;shield.&rdquo; Explore the name&rsquo;s origins, early records, and notable bearers. This is surname research, not proof of this family&rsquo;s lineage.</p>
+    <a class="archive-button archive-button--paper" href="/the-schild-name/">Read about the Schild name &rarr;</a>
   </section>
 
   <section class="section merch reveal" id="merchandise">
@@ -345,7 +241,7 @@
     <h2>Help Us Keep the Record</h2>
     <p class="lede">Do you have an old photograph, a family story, a document, a date, or a correction? This archive is only as complete as what the family shares.</p>
 
-    <form id="contact-form" class="contact-form">
+    <form id="contact-form" class="contact-form" method="post" action="https://api.web3forms.com/submit">
       <!--
         Backend: Web3Forms (https://web3forms.com). Access key set up for
         david@schildfamily.com on 2026-09-01 (form: "Schild Family Archive -
@@ -372,30 +268,37 @@
       <label for="cf-message">What would you like to share?</label>
       <textarea id="cf-message" name="message" rows="5" required placeholder="A photograph, a story, a date, a correction&hellip;"></textarea>
 
+      <label for="cf-relationship">How are you related to the Schilds? <span class="form-optional">(optional)</span></label>
+      <input type="text" id="cf-relationship" name="relationship" maxlength="200">
+
+      <label for="cf-document-link">Link to photos or documents <span class="form-optional">(optional)</span></label>
+      <input type="url" id="cf-document-link" name="document_link" autocomplete="url" placeholder="https://" aria-describedby="contact-privacy">
+
       <button type="submit" class="btn-submit">Send to the Archive</button>
+      <p class="form-expectation" id="contact-privacy">We’ll review what you share before adding it to the archive and may email you with questions. Please don’t share private records or photos without permission.</p>
+      <div class="form-success" id="contact-success" role="region" aria-labelledby="contact-success-title" tabindex="-1" hidden>
+        <h3 id="contact-success-title">Thank you for sharing</h3>
+        <p>Your message reached the archive. We’ll review it and reply if we have a question.</p>
+      </div>
       <p class="form-status" id="contact-status" role="status" aria-live="polite"></p>
     </form>
   </section>
 </main>
 
 <footer class="site-footer">
-  <img class="footer-mark" src="assets/shield.svg" alt="" width="20" height="23">
+  <nav class="footer-nav" aria-label="Footer">
+    <a href="/history/">History</a>
+    <a href="/history/stories/">Stories</a>
+    <a href="/history/timeline/">Timeline</a>
+    <a href="/history/people/">People</a>
+    <a href="/history/places/">Places</a>
+    <a href="/history/archive/">Archive</a>
+    <a href="/#contribute">Contribute</a>
+    <a href="/#merchandise">Shop</a>
+  </nav>
+  <img class="footer-mark" src="/assets/shield.svg" alt="" width="20" height="23">
   <p>The Schild Family Archive &middot; a free, ongoing family history project.</p>
 </footer>
 <script src="app.js" defer></script>
-<script>
-  document.getElementById("home-history-visual").innerHTML =
-    '<svg viewBox="0 0 320 180" preserveAspectRatio="xMidYMid slice" role="presentation">' +
-    '<rect width="320" height="180" fill="#1b1712"/>' +
-    '<rect x="24" y="24" width="130" height="132" fill="none" stroke="#a9812f" stroke-width="1.5" opacity="0.55"/>' +
-    '<line x1="42" y1="52" x2="138" y2="52" stroke="#d8b466" stroke-width="1.5" opacity="0.7"/>' +
-    '<line x1="42" y1="68" x2="138" y2="68" stroke="#8c8272" stroke-width="1" opacity="0.55"/>' +
-    '<line x1="42" y1="82" x2="120" y2="82" stroke="#8c8272" stroke-width="1" opacity="0.55"/>' +
-    '<line x1="42" y1="96" x2="130" y2="96" stroke="#8c8272" stroke-width="1" opacity="0.55"/>' +
-    '<line x1="42" y1="118" x2="110" y2="118" stroke="#8c8272" stroke-width="1" opacity="0.4"/>' +
-    '<circle cx="235" cy="90" r="50" fill="none" stroke="#a9812f" stroke-width="1.5" opacity="0.5"/>' +
-    '<path d="M235 64v52M209 90h52" stroke="#d8b466" stroke-width="1.5" opacity="0.6"/>' +
-    '</svg>';
-</script>
 </body>
 </html>

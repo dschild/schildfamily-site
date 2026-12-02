@@ -67,12 +67,22 @@
     );
   }
 
+  var storyCover = {
+    "alfred-schild": ["Alfred Schild", "Physics · Relativity", "alfred"],
+    "rolf-schild": ["Rolf Schild", "Engineering · Medical technology", "rolf"]
+  };
+
   function storyCardHTML(id) {
     var s = D.stories[id];
     if (!s) return "";
-    var visual = s.cardImage
-      ? '<img src="' + s.cardImage.src + '" alt="" loading="lazy">'
-      : docFrameSVG();
+    var cover = storyCover[id];
+    var visual = cover
+      ? '<span class="h-story-type-cover h-story-type-cover--' + cover[2] +
+        '"><span class="h-story-type-label">From the archive</span><span class="h-story-type-name">' + cover[0] +
+        '</span><span class="h-story-type-topic">' + cover[1] + '</span></span>'
+      : s.cardImage
+        ? '<img src="' + s.cardImage.src + '" alt="" loading="lazy" decoding="async" width="' + s.cardImage.width + '" height="' + s.cardImage.height + '">'
+        : docFrameSVG();
     return (
       '<a class="h-story-card" href="/history/stories/' + id + '/">' +
       '<span class="h-story-card-visual" aria-hidden="true">' + visual + "</span>" +
@@ -111,8 +121,19 @@
       html = D.stories[id].places.map(placeCardHTML).join("");
     } else if (kind === "people-for-place" && D.places[id]) {
       html = D.places[id].people.map(personCardHTML).join("");
-    } else if (kind === "all-stories") {
-      html = Object.keys(D.stories).map(storyCardHTML).join("");
+    } else if (kind === "featured-stories" || kind === "more-stories" || kind === "all-stories") {
+      var featured = ["alfred-schild", "rolf-schild", "early-schilds-fredericksburg"];
+      var storyIds = featured.concat(Object.keys(D.stories).filter(function (storyId) {
+        return featured.indexOf(storyId) === -1;
+      }));
+      if (kind === "featured-stories") {
+        storyIds = featured;
+      } else if (kind === "more-stories") {
+        storyIds = storyIds.filter(function (storyId) {
+          return storyId !== id && D.stories[storyId];
+        }).slice(0, 3);
+      }
+      html = storyIds.map(storyCardHTML).join("");
     } else if (kind === "all-people") {
       html = Object.keys(D.people).map(function (pid) { return personProfileCardHTML(pid); }).join("");
     } else if (kind === "all-places") {
@@ -126,6 +147,156 @@
   }
 
   document.querySelectorAll("[data-related]").forEach(renderMount);
+
+  /* Catalog filters use the hand-authored records already on the page.
+     Title/description and archive relationships come from the same data
+     as the rest of the history site. No query leaves the visitor's device. */
+  var entityDecoder = document.createElement("textarea");
+
+  function plain(text) {
+    entityDecoder.innerHTML = text || "";
+    return entityDecoder.value;
+  }
+
+  function normalized(text) {
+    return plain(text).normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().trim();
+  }
+
+  function entityText(ids, entities, field) {
+    return (ids || []).map(function (id) {
+      return entities[id] && entities[id][field] || "";
+    }).join(" ");
+  }
+
+  function linkedIds(row, group) {
+    var route = new RegExp("/history/" + group + "/([^/]+)/?(?:index[.]html)?$");
+    return Array.from(row.querySelectorAll("a[href]")).flatMap(function (a) {
+      var match = a.host === location.host && a.protocol === location.protocol && a.pathname.match(route);
+      return match ? [match[1]] : [];
+    });
+  }
+
+  function relatedTitle(row, selector) {
+    var title = row.querySelector(selector);
+    return title ? title.textContent : "";
+  }
+
+  function decadeFor(value) {
+    var year = String(value || "").match(/\b(1[0-9]{3}|20[0-9]{2})/);
+    return year ? Math.floor(Number(year[0]) / 10) * 10 : null;
+  }
+
+  document.querySelectorAll("[data-history-catalog]").forEach(function (catalog) {
+    var controls = catalog.querySelector("[data-catalog-controls]");
+    var isTimeline = catalog.getAttribute("data-history-catalog") === "timeline";
+    var dataStories = Object.keys(D.stories);
+    var eventsByTitle = new Map((D.events || []).map(function (event) {
+      return [normalized(event.title), event];
+    }));
+    var rows = Array.from(catalog.querySelectorAll(isTimeline ? ".h-vtimeline-item" : ".h-archive-list .h-archive-card")).map(function (row) {
+      var button = row.querySelector("[data-viewer]");
+      var docId = button ? button.getAttribute("data-viewer") : "";
+      var record = D.archive[docId] || {};
+      var event = isTimeline ? eventsByTitle.get(normalized(relatedTitle(row, ".h-vtimeline-title"))) : null;
+      var peopleIds = linkedIds(row, "people").concat(event ? event.people || [] : record.people || []);
+      var placeIds = linkedIds(row, "places").concat(event ? event.places || [] : record.place ? [record.place] : []);
+      var storyIds = linkedIds(row, "stories").concat(event && event.story ? [event.story] : []);
+      if (!isTimeline) {
+        storyIds = storyIds.concat(dataStories.filter(function (id) {
+          return (D.stories[id].documents || []).indexOf(docId) !== -1;
+        }));
+      }
+      var people = entityText(peopleIds, D.people, "name");
+      var places = entityText(placeIds, D.places, "name");
+      var stories = entityText(storyIds, D.stories, "title");
+      return {
+        element: row,
+        decade: decadeFor(isTimeline ? relatedTitle(row, ".h-vtimeline-date") :
+          record.date || relatedTitle(row, ".h-archive-type")),
+        fields: {
+          people: normalized(people), places: normalized(places), stories: normalized(stories),
+          all: normalized([row.textContent, people, places, stories].join(" "))
+        }
+      };
+    });
+
+    if (!controls || !rows.length) return;
+    var input = controls.querySelector("#catalog-search");
+    var field = controls.querySelector("#catalog-field");
+    var jumps = controls.querySelector("[data-catalog-jumps]");
+    var count = controls.querySelector("[data-catalog-count]");
+    var activeDecade = null;
+
+    function render() {
+      var terms = normalized(input.value).split(/\s+/).filter(Boolean);
+      var firstInDecade = new Map();
+      var shown = 0;
+      rows.forEach(function (row) {
+        var matches = terms.every(function (term) { return row.fields[field.value].indexOf(term) >= 0; });
+        if (matches && row.decade !== null && !firstInDecade.has(row.decade)) firstInDecade.set(row.decade, row.element);
+        row.element.hidden = !matches || (activeDecade !== null && row.decade !== activeDecade);
+        if (!row.element.hidden) shown++;
+      });
+      // The buttons persist across input modes; visual state and link targets
+      // follow the first currently visible result for each decade.
+      jumps.querySelectorAll("a").forEach(function (link) {
+        var date = Number(link.getAttribute("data-decade"));
+        var target = firstInDecade.get(date);
+        link.hidden = !target;
+        if (date === activeDecade) link.setAttribute("aria-current", "true");
+        else link.removeAttribute("aria-current");
+        if (target) {
+          rows.forEach(function (row) {
+            if (row.element.id === "decade-" + date && row.element !== target) row.element.removeAttribute("id");
+          });
+          target.id = "decade-" + date;
+          target.tabIndex = -1;
+        }
+      });
+      var noun = isTimeline ? (shown === 1 ? "event" : "events") : (shown === 1 ? "record" : "records");
+      count.textContent = shown ? shown + " " + noun + " shown" +
+        (activeDecade !== null ? " · " + activeDecade + "s" : "") + "." :
+        "No " + noun + " match. Try another search or clear filters.";
+    }
+
+    Array.from(new Set(rows.map(function (row) { return row.decade; }).filter(function (date) { return date !== null; })))
+      .sort(function (a, b) { return a - b; })
+      .forEach(function (date) {
+        var link = document.createElement("a");
+        link.href = "#decade-" + date;
+        link.textContent = date + "s";
+        link.setAttribute("data-decade", date);
+        link.addEventListener("click", function () {
+          if (!isTimeline) {
+            activeDecade = date;
+            render();
+          }
+        });
+        jumps.appendChild(link);
+      });
+    input.addEventListener("input", function () { activeDecade = null; render(); });
+    field.addEventListener("change", function () { activeDecade = null; render(); });
+    controls.querySelector("[data-catalog-reset]").addEventListener("click", function () {
+      input.value = "";
+      field.value = "all";
+      activeDecade = null;
+      render();
+      if (location.hash.indexOf("#decade-") === 0) history.replaceState(null, "", location.pathname + location.search);
+      input.focus();
+    });
+    controls.hidden = false;
+    render();
+    if (/^#decade-\d{4}$/.test(location.hash)) {
+      var initialTarget = document.getElementById(location.hash.slice(1));
+      if (initialTarget) {
+        if (!isTimeline) {
+          activeDecade = Number(location.hash.slice(8));
+          render();
+        }
+        initialTarget.scrollIntoView();
+      }
+    }
+  });
 
   /* ---------- Small reusable SVGs (document frame / place pin) ---------- */
   function docFrameSVG() {

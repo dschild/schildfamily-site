@@ -14,8 +14,8 @@ existing content into the right schema.org type per page:
   - every other page     -> CollectionPage (title/description only)
 
 history-data.js is a plain JS object literal (window.HistoryData = {...});
-it's dumped to JSON via Node first (see HISTORY_DATA_JSON) rather than
-parsed by hand.
+it is loaded with Node rather than parsed by hand. Non-home pages also get
+BreadcrumbList markup for the existing archive hierarchy.
 
 Idempotent: re-running updates the previously generated block in place
 rather than duplicating it. Safe to re-run after editing history-data.js
@@ -26,10 +26,11 @@ import html
 import json
 import os
 import re
+import subprocess
+from pathlib import Path
 
-ROOT = "/tmp/schildfamily-site"
+ROOT = str(Path(__file__).resolve().parents[1])
 SITE_URL = "https://schildfamily.com"
-HISTORY_DATA_JSON = "/tmp/history-data.json"
 LOGO_URL = f"{SITE_URL}/assets/shield.svg"
 SITE_NAME = "The Schild Family Archive"
 
@@ -38,8 +39,9 @@ END_MARK = "<!-- /SCHEMA.ORG STRUCTURED DATA -->"
 
 
 def load_history_data():
-    with open(HISTORY_DATA_JSON, encoding="utf-8") as f:
-        return json.load(f)
+    data_path = os.path.join(ROOT, "history-data.js")
+    js = "global.window={};require(process.argv[1]);process.stdout.write(JSON.stringify(window.HistoryData));"
+    return json.loads(subprocess.check_output(["node", "-e", js, data_path], text=True))
 
 
 def unesc(s):
@@ -92,11 +94,10 @@ def build_person(pid, D, title, desc, canonical, image):
         "@context": "https://schema.org",
         "@type": "Person",
         "name": unesc(p.get("name")),
-        "familyName": "Schild",
         "description": desc or unesc(p.get("summary")),
         "url": canonical,
     }
-    if image:
+    if image and not image.endswith("/social-default-schild-archive.jpg"):
         obj["image"] = image
     if p.get("birthPlace"):
         obj["birthPlace"] = unesc(p["birthPlace"])
@@ -167,6 +168,32 @@ def build_schema(route, path, D):
     else:
         obj = build_collection_page(title, desc, canonical)
 
+    if route != "/":
+        # Use real, navigable archive levels, not guesses about family relationships.
+        labels = {"history": "History", "stories": "Stories", "timeline": "Timeline",
+                  "people": "People", "places": "Places", "archive": "Archive",
+                  "the-schild-name": "The Schild Name"}
+        parts = route.strip("/").split("/")
+        plain_title = re.split(r"\s+·\s+", title)[0]
+        entity_title = obj.get("headline") or obj.get("name")
+        if entity_title:
+            plain_title = re.split(r"\s+·\s+", entity_title)[0]
+        items = [("/", "Home")]
+        for index, part in enumerate(parts):
+            url = "/" + "/".join(parts[:index + 1]) + "/"
+            name = labels.get(part, plain_title)
+            items.append((url, name))
+        breadcrumb = {
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+                {"@type": "ListItem", "position": i, "name": name, "item": SITE_URL + url}
+                for i, (url, name) in enumerate(items, start=1)
+            ],
+        }
+        obj.pop("@context", None)
+        if route == "/the-schild-name/":
+            obj["@type"] = "WebPage"
+        obj = {"@context": "https://schema.org", "@graph": [obj, breadcrumb]}
     return obj, html_src
 
 
